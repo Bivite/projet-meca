@@ -1876,8 +1876,12 @@ return;
 }
 checkChangelogOnLogin();
 }
-var BUILD_VERSION='V0.06.43';
+var BUILD_VERSION='V0.06.44';
 var CHANGELOG=[
+{v:'V0.06.44',items:[
+'10 nouvelles cartes RARES : CAMÉLÉON, RICOCHET, COURT-JUS, BRANCARDIER, MORTIER, CONDENSATEUR, PASSE-MURAILLE, BÉLIER, HÉRISSON et COFFRE-FORT, chacune avec son animation.',
+'Cinq d’entre elles viennent tout droit des Enfers : CAMÉLÉON, MORTIER, HÉRISSON, COFFRE-FORT et PASSE-MURAILLE.',
+]},
 {v:'V0.06.43',items:[
 'Combat : la grande carte (toucher une carte de ta main ou du terrain) s’affiche directement en relief 3D, dès la première fois. Les grandes cartes de chaque rareté sont préparées pendant l’écran VS.',
 ]},
@@ -4548,6 +4552,16 @@ const CHAR_LORE={
 'ÉCLAIREUR':{pilot:'Lt. Kenji « Vif » Arakawa',text:"Arakawa court devant tout le monde, toujours. Chaque cible qu'il abat envoie ses données au reste de l'escouade, et le commandement en tire aussitôt sa prochaine carte. Rapide, fragile, et impossible à rattraper."},
 'RECYCLEUR':{pilot:'Sgt. Bruno « Ferraille » Lacaze',text:"Dans la casse de Lacaze, rien ne se perd : la pince arrache, le broyeur avale, et la chambre verte recrache des protocoles Tech comme neufs. Ce qui a déjà servi une fois servira encore."},
 'DRONE-BOUCLIER':{pilot:'Aucun — drone de protection autonome',text:"Le DRONE-BOUCLIER n'a pas d'arme : il a un bouclier. Il fonce devant l'allié menacé, déploie son mur d'hexagones et lui renvoie au passage une décharge d'énergie qui rend sa riposte plus mordante."},
+'CAMÉLÉON':{pilot:'Sgt. Mara « Reflet » Ilunga',text:"Ilunga ne combat jamais à découvert. Les panneaux du CAMÉLÉON copient la lumière, la vase, les épaves… et, au contact de l'ennemi, sa manière de frapper. Dans les marais des Enfers, on ne le voit qu'au moment où il est déjà trop tard."},
+'RICOCHET':{pilot:'Cpl. Dante « Zigzag » Moreau',text:"Moreau ne vise jamais tout droit. Ses deux fusils tirent des balles blindées qui rebondissent sur l'acier, les poutres et les carcasses, jusqu'à trouver la prochaine cible. Dans l'aciérie, son terrain de jeu, chaque tir en vaut trois."},
+'COURT-JUS':{pilot:'Sgt. Ivy « Disjoncteur » Varga',text:"Ivy Varga, la petite sœur de Lena, la pilote de VOLT, a gardé les bobines et changé de métier : elle ne détruit pas, elle coupe. Une main dans le transformateur, et le module ennemi tombe en panne pour tout un tour."},
+'BRANCARDIER':{pilot:'Cap. Henrik « Bon Samaritain » Dahl',text:"Dahl ne tire pas. Il arpente les champs de bataille enneigés à la recherche de ce qui peut encore être sauvé : pilotes, pièces, munitions. Chaque mécha tombé lui laisse de quoi remettre le chef d'escouade debout."},
+'MORTIER':{pilot:'Sgt. Igor « Cloche » Baranov',text:"Baranov tire au-dessus des lignes, toujours en cloche, toujours au même endroit : la case d'en face. Dans la zone volcanique, ses obus retombent avec la cendre, un par tour, sans jamais s'arrêter."},
+'CONDENSATEUR':{pilot:'Lt. Sofia « Patience » Reyes',text:"Reyes ne tire jamais la première. Perchée sur le barrage, elle laisse son canon avaler l'énergie, tour après tour, jusqu'à ce que la décharge soit assez forte pour tout balayer d'un coup."},
+'PASSE-MURAILLE':{pilot:'Aucun — prototype à phase de la citadelle',text:"Né dans les forges de la citadelle d'EL DIABLO, le PASSE-MURAILLE fait vibrer sa coque jusqu'à traverser l'acier. Les Tanks ne l'arrêtent pas : il passe au travers et va frapper ce qu'ils protègent."},
+'BÉLIER':{pilot:'Sgt. Bruno « Tête de Bélier » Kessler',text:"Kessler a vissé une tête de bélier en acier sur son mécha et n'a plus jamais freiné. Quand une porte tombe, il ne s'arrête pas : il continue jusqu'au chef d'en face."},
+'HÉRISSON':{pilot:'Cpl. Tomas « Épine » Novák',text:"Les pointes du HÉRISSON ont été taillées dans l'obsidienne des plaines de lave. Novák n'attaque presque jamais : il attend. Chaque coup porté contre lui se paie en éclats de verre noir."},
+'COFFRE-FORT':{pilot:'Maj. Greta « Banque » Hollander',text:"Hollander pilote un coffre-fort forgé au cœur de la montagne. Rien n'entre, rien ne sort… sauf le jour où il tombe : alors la porte s'ouvre, et l'ennemi y trouve un butin à piocher."},
 'BALISE':{pilot:'Aucun — balise autonome du réseau orbital',text:"Plantée au milieu des ruines, BALISE n'a ni arme ni pilote : juste un mât d'antennes et un œil cyan qui ne dort jamais. Elle capte, trie et relaie chaque ordre du réseau orbital. Tant qu'elle émet, les protocoles Tech de l'escouade s'exécutent plus vite et coûtent moins cher."},
 'FERRAILLEUR':{pilot:'Sgt. Marco « Boulon » Ferretti',text:"Ferretti a grandi dans les décharges de la périphérie, où chaque épave vaut quelque chose. Son mécha, rafistolé de pièces récupérées, broie ce qu'il touche. Et quand il finit lui-même à la casse, son noyau d'énergie sert encore : rien ne se perd chez les ferrailleurs."},
 'SENTINELLE-9':{pilot:'Aucun — unité de garde série S-9',text:"Neuf générations de logiciels de garde tournent dans la tête de SENTINELLE-9. Elle ne bouge pas, elle observe. Chaque coup porté à un allié est enregistré, analysé, et son œil rouge s'allume un peu plus fort : la riposte n'en sera que plus précise."},
@@ -5098,7 +5112,57 @@ artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-a
 ultName:"DÔME DE PROTECTION",ultMult:1.4,ultDesc:"Double toutes ses statistiques (ATQ, DEF, PV)",
 base:{atk:0,def:34,hp:300},max:{atk:0,def:240,hp:1150},owned:false,seen:false,
 art:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/drone-bouclier-art.webp',
-artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/drone-bouclier-art-ext.webp'}
+artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/drone-bouclier-art-ext.webp'},
+{name:"CAMÉLÉON",rarity:"rare",color:"#4fe3a1",shape:"block",role:"Infiltration — mécha à camouflage adaptatif",
+ultName:"ULTIME",ultMult:1.4,ultDesc:"Double toutes ses statistiques (ATQ, DEF, PV)",
+base:{atk:14,def:26,hp:290},max:{atk:110,def:190,hp:1100},owned:false,seen:false,
+art:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/cameleon-art.webp',
+artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/cameleon-art-ext.webp'},
+{name:"RICOCHET",rarity:"rare",color:"#ffb02e",shape:"block",role:"Tireur — mécha à deux fusils",
+ultName:"ULTIME",ultMult:1.4,ultDesc:"Double toutes ses statistiques (ATQ, DEF, PV)",
+base:{atk:22,def:18,hp:290},max:{atk:170,def:130,hp:1100},owned:false,seen:false,
+art:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/ricochet-art.webp',
+artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/ricochet-art-ext.webp'},
+{name:"COURT-JUS",rarity:"rare",color:"#3fb6ff",shape:"block",role:"Saboteur — brouilleur électrique",
+ultName:"ULTIME",ultMult:1.4,ultDesc:"Double toutes ses statistiques (ATQ, DEF, PV)",
+base:{atk:22,def:26,hp:290},max:{atk:170,def:190,hp:1100},owned:false,seen:false,
+art:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/court-jus-art.webp',
+artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/court-jus-art-ext.webp'},
+{name:"BRANCARDIER",rarity:"rare",color:"#4ade80",shape:"block",role:"Soutien — mécha de secours",
+ultName:"ULTIME",ultMult:1.4,ultDesc:"Double toutes ses statistiques (ATQ, DEF, PV)",
+base:{atk:22,def:26,hp:330},max:{atk:170,def:190,hp:1250},owned:false,seen:false,
+art:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/brancardier-art.webp',
+artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/brancardier-art-ext.webp'},
+{name:"MORTIER",rarity:"rare",color:"#e0723a",shape:"block",role:"Artillerie — tube lourd à tir courbe",
+ultName:"ULTIME",ultMult:1.4,ultDesc:"Double toutes ses statistiques (ATQ, DEF, PV)",
+base:{atk:14,def:26,hp:330},max:{atk:110,def:190,hp:1250},owned:false,seen:false,
+art:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/mortier-art.webp',
+artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/mortier-art-ext.webp'},
+{name:"CONDENSATEUR",rarity:"rare",color:"#39e6ff",shape:"block",role:"Artillerie — canon à charge électrique",
+ultName:"ULTIME",ultMult:1.4,ultDesc:"Double toutes ses statistiques (ATQ, DEF, PV)",
+base:{atk:14,def:26,hp:330},max:{atk:110,def:190,hp:1250},owned:false,seen:false,
+art:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/condensateur-art.webp',
+artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/condensateur-art-ext.webp'},
+{name:"PASSE-MURAILLE",rarity:"rare",color:"#b46bff",shape:"block",role:"Infiltration — mécha à phase",
+ultName:"ULTIME",ultMult:1.4,ultDesc:"Double toutes ses statistiques (ATQ, DEF, PV)",
+base:{atk:32,def:10,hp:260},max:{atk:230,def:80,hp:1000},owned:false,seen:false,
+art:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/passe-muraille-art.webp',
+artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/passe-muraille-art-ext.webp'},
+{name:"BÉLIER",rarity:"rare",color:"#ff7a2a",shape:"block",role:"Assaut — bouclier frontal renforcé",
+ultName:"ULTIME",ultMult:1.4,ultDesc:"Double toutes ses statistiques (ATQ, DEF, PV)",
+base:{atk:38,def:10,hp:290},max:{atk:270,def:80,hp:1100},owned:false,seen:false,
+art:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/belier-art.webp',
+artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/belier-art-ext.webp'},
+{name:"HÉRISSON",rarity:"rare",color:"#9aa3ad",shape:"block",role:"Défense — blindage à pointes d’obsidienne",
+ultName:"ULTIME",ultMult:1.4,ultDesc:"Double toutes ses statistiques (ATQ, DEF, PV)",
+base:{atk:14,def:26,hp:330},max:{atk:110,def:190,hp:1250},owned:false,seen:false,
+art:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/herisson-art.webp',
+artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/herisson-art-ext.webp'},
+{name:"COFFRE-FORT",rarity:"rare",color:"#e8c45a",shape:"block",role:"Défense — mécha-coffre blindé",
+ultName:"ULTIME",ultMult:1.4,ultDesc:"Double toutes ses statistiques (ATQ, DEF, PV)",
+base:{atk:28,def:36,hp:330},max:{atk:200,def:250,hp:1250},owned:false,seen:false,
+art:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/coffre-fort-art.webp',
+artExt:'https://okrdywhctnlayyfltivc.supabase.co/storage/v1/object/public/card-assets/cards/coffre-fort-art-ext.webp'}
 ];
 const BTL_TOKEN_DEFS=[
 {name:"MALGAME",rarity:"epique",color:"#d19a3c",shape:"MALGAME",role:"Colosse blessé — le géant en miettes",
@@ -5172,7 +5236,7 @@ holo:['MOTOKO','ZAPPAN','TOA2','MOG-AI','LE COMÈTEUR'],
 ecarlate:['DELOK','MED-07','MORPHE','GAPIX','GAZELLE','STAR-HUNTER','TUNNELIER','GRIEVER','AMALGAME','MAGNEMER','EL-DIABLO','MATRIARCHE'],
 legendaire:['CONQUEST','WHIPLASH','BEAST','SHADOW','CHEIF 117','NEUTRON','MED-POD','RHINO','EXO-MKVII','HAKILX','SEEKER','LARVOTRON','GOLDY','LOUZY','RODEUR','CHAOS','DAMNATION'],
 epique:['PRAWN','EXO-MKV','DOZEUR','EXO-MKIV','CATER-PILLARD','EXO-MKX','SYLVERLAKE','CASSIS','DIMAVERSE','PIGTAIL','TRASH-BOT','RYPEAL','AKRYLIN','MUCUS','MELT','WATCHER','PITRA','EVEN'],
-rare:['ARKHAUL','JIPASIS','HARKO','BRI-KB-ROCK','BUZZY','TECHNOSORUS','HYPPER','DILUS','KRIGER','SCOPT','DUMADED','LACRIUM','RAZOPS','FENCY','EXO-MKI','GOTHIKA','TORTUGA','ELYSIUM','SCOOT','POUNDER','PITTY BELL','SOSFOR','GAST','TANDEEM','MARCH','GATEKEEPER','KEEPER','FL-1','BALISE','FERRAILLEUR','SENTINELLE-9','VOLT','COLIBRI','RADAR','MULET','ÉCLAIREUR','RECYCLEUR','DRONE-BOUCLIER']
+rare:['ARKHAUL','JIPASIS','HARKO','BRI-KB-ROCK','BUZZY','TECHNOSORUS','HYPPER','DILUS','KRIGER','SCOPT','DUMADED','LACRIUM','RAZOPS','FENCY','EXO-MKI','GOTHIKA','TORTUGA','ELYSIUM','SCOOT','POUNDER','PITTY BELL','SOSFOR','GAST','TANDEEM','MARCH','GATEKEEPER','KEEPER','FL-1','BALISE','FERRAILLEUR','SENTINELLE-9','VOLT','COLIBRI','RADAR','MULET','ÉCLAIREUR','RECYCLEUR','DRONE-BOUCLIER','CAMÉLÉON','RICOCHET','COURT-JUS','BRANCARDIER','MORTIER','CONDENSATEUR','PASSE-MURAILLE','BÉLIER','HÉRISSON','COFFRE-FORT']
 };
 const CARD_STATS={
 'MOTOKO':[9,5,8],'ZAPPAN':[10,3,8],'TOA2':[6,8,9],'MOG-AI':[9,4,8],
@@ -5181,6 +5245,7 @@ const CARD_STATS={
 'PRAWN':[5,4,6],'EXO-MKV':[7,2,5],'DOZEUR':[4,4,6],'EXO-MKIV':[6,2,5],'CATER-PILLARD':[3,5,6],'EXO-MKX':[3,6,6],
 'BALISE':[1,3,5],'FERRAILLEUR':[3,2,4],'SENTINELLE-9':[2,4,4],'VOLT':[3,1,4],'COLIBRI':[0,3,4],
 'RADAR':[2,2,4],'MULET':[1,4,5],'ÉCLAIREUR':[3,2,3],'RECYCLEUR':[2,3,4],'DRONE-BOUCLIER':[0,5,4],
+'CAMÉLÉON':[1,3,4],'RICOCHET':[2,2,4],'COURT-JUS':[2,3,4],'BRANCARDIER':[2,3,5],'MORTIER':[1,3,5],'CONDENSATEUR':[1,3,5],'PASSE-MURAILLE':[3,1,3],'BÉLIER':[4,1,4],'HÉRISSON':[1,3,5],'COFFRE-FORT':[3,5,5],
 'ARKHAUL':[1,2,5],'JIPASIS':[1,3,5],'HARKO':[2,4,3],'BRI-KB-ROCK':[1,3,5],'BUZZY':[1,2,5],'TECHNOSORUS':[3,2,4],'HYPPER':[1,4,4],'DILUS':[2,3,4],'KRIGER':[3,3,3],'SCOPT':[4,2,3],'DUMADED':[2,3,5],'LACRIUM':[4,1,4],'RAZOPS':[2,4,4],'FENCY':[1,5,5],'EXO-MKI':[2,0,5],'AMALGAME':[6,3,7],'MALGAME':[4,3,6],'MALAME':[3,2,4],'GOTHIKA':[5,2,4],'TORTUGA':[1,3,5],'ELYSIUM':[4,1,3],'SCOOT':[3,1,4],'POUNDER':[4,2,5],'PITTY BELL':[3,1,4],'SOSFOR':[4,3,5],'GAST':[3,1,3],'SYLVERLAKE':[4,5,6],'ANAKA':[4,0,2],'KOTAMA':[4,0,2]
 };
 const NEW_RARES_V0505=["SCOOT","POUNDER","PITTY BELL","SOSFOR","GAST"];
@@ -8306,7 +8371,7 @@ if(open)return{w,open,start,end,next:end,mode:specMode(w),key:'spec:'+w,deck:spe
 const n=w+1;
 return{w:n,open:false,start:specUtc(SPEC_E0+n*SPEC_WEEK),end:specUtc(SPEC_E0+n*SPEC_WEEK+SPEC_OPEN),next:specUtc(SPEC_E0+n*SPEC_WEEK),mode:specMode(n),key:'spec:'+n,deck:specDeck(n)};
 }
-var CARD_VIDS={"PREMIÈRE LIGNE":"vid/premiere-ligne-2e103fe2.mp4","BESOIN DE SOIN ?":"vid/besoin-de-soin-723b903f.mp4","SECOND SOUFFLE":"vid/second-souffle-3efc29bc.mp4","TERRAIN MINÉ":"vid/terrain-mine-210bea1e.mp4","DUEL":"vid/duel-f59d9b3f.mp4","RADAR":"vid/radar-05c086d3.mp4","MULET":"vid/mulet-d7a7d644.mp4","ÉCLAIREUR":"vid/eclaireur-b7fd75ef.mp4","RECYCLEUR":"vid/recycleur-4644fe5c.mp4","DRONE-BOUCLIER":"vid/drone-bouclier-cd835125.mp4","BALISE":"vid/balise-d3e5e73d.mp4","FERRAILLEUR":"vid/ferrailleur-f38e8abd.mp4","SENTINELLE-9":"vid/sentinelle-9-a2d0fd20.mp4","VOLT":"vid/volt-41510e99.mp4","COLIBRI":"vid/colibri-cbb5f810.mp4","EVEN":"vid/even-ef199cd4.mp4","PITRA":"vid/pitra-b79bbfab.mp4","DAMNATION":"vid/damnation-f13336f3.mp4","WATCHER":"vid/watcher-016ba8b9.mp4","MELT":"vid/melt-ec8ad374.mp4","CHAOS":"vid/chaos-3e22c401.mp4","MUCUS":"vid/mucus-0340bd00.mp4","LE MARAIS":"vid/le-marais-34b07035.mp4","RODEUR":"vid/rodeur-c92242db.mp4","LA FORGE":"vid/la-forge-8b0b66b1.mp4","AKRYLIN":"vid/akrylin-c027be3b.mp4","GATEKEEPER":"vid/gatekeeper-21f0660f.mp4","LOUZY":"vid/louzy-121f2a9d.mp4","GOLDY":"vid/goldy-91b78c54.mp4","MATRIARCHE":"vid/matriarche-298a1eb2.mp4","EL-DIABLO":"vid/el-diablo-29e48ede.mp4","AMALGAME":"vid/amalgame-66ad476c.mp4","ARKHAUL":"vid/arkhaul-e6d45842.mp4","BARRAGES":"vid/barrages-07fc51fa.mp4","BRI-KB-ROCK":"vid/bri-kb-rock-95d2f1ef.mp4","BUZZY":"vid/buzzy-6c84f36d.mp4","CASSIS":"vid/cassis-46db0575.mp4","CHEIF 117":"vid/cheif-117-c3134bbf.mp4","CONQUEST":"vid/conquest-803b95f8.mp4","DILUS":"vid/dilus-9ef632eb.mp4","DIMAVERSE":"vid/dimaverse-9fbc3191.mp4","DOZEUR":"vid/dozeur-2f0815e6.mp4","DUMADED":"vid/dumaded-a65172e1.mp4","ELYSIUM":"vid/elysium-00a2a1fa.mp4","EXO-MKI":"vid/exo-mki-59ef3b4d.mp4","EXO-MKVII":"vid/exo-mkvii-d60ace9c.mp4","EXTERMINATION":"vid/extermination-4f67b994.mp4","GAPIX":"vid/gapix-ece1e66e.mp4","GAZELLE":"vid/gazelle-601d2305.mp4","GOTHIKA":"vid/gothika-13c2fdf8.mp4","GRIEVER":"vid/griever-0b641a85.mp4","HAKILX":"vid/hakilx-05ae6927.mp4","HARKO":"vid/harko-4ba37dd7.mp4","HÉROS ENGAGÉ":"vid/heros-engage-535a61a0.mp4","JIPASIS":"vid/jipasis-06b2e2bc.mp4","KRIGER":"vid/kriger-a335b96f.mp4","LACRIUM":"vid/lacrium-19c2fba6.mp4","LARVOTRON":"vid/larvotron-8d21e2c0.mp4","LE COMÈTEUR":"vid/le-cometeur-dfe4ffad.mp4","MAGNEMER":"vid/magnemer-0951f52e.mp4","MARCH":"vid/march-1d6b993d.mp4","MED-POD":"vid/med-pod-12295e8f.mp4","MOG-AI":"vid/mog-ai-d939a3f2.mp4","MOTOKO":"vid/motoko-cf8642ce.mp4","PIGTAIL":"vid/pigtail-5983a01e.mp4","PILE D’ÉNERGIE":"vid/pile-denergie-7f24f68a.mp4","PITTY BELL":"vid/pitty-bell-efb72c02.mp4","POSITRON":"vid/positron-5eb8ba0e.mp4","PRAWN":"vid/prawn-a1485653.mp4","PRÉPARATION":"vid/preparation-0c48fe58.mp4","RAZOPS":"vid/razops-fad98414.mp4","RENFORTS":"vid/renforts-560d2c61.mp4","RHINO":"vid/rhino-dd4c9e37.mp4","RYPEAL":"vid/rypeal-0d885b72.mp4","SABOTAGE":"vid/sabotage-cdd020eb.mp4","SCOPT":"vid/scopt-39575245.mp4","SEEKER":"vid/seeker-f43968df.mp4","SHADOW":"vid/shadow-ac7b1249.mp4","SOUS PRESSION":"vid/sous-pression-af420c07.mp4","STAR-HUNTER":"vid/star-hunter-bec65512.mp4","SYLVERLAKE":"vid/sylverlake-64a1f6c3.mp4","TANDEEM":"vid/tandeem-381a493b.mp4","TECHNOSORUS":"vid/technosorus-343b4a3d.mp4","TOA2":"vid/toa2-9a9dceca.mp4","TORTUGA":"vid/tortuga-de52c9ee.mp4","TRANSPORTEUR":"vid/transporteur-d12e04f4.mp4","TRASH-BOT":"vid/trash-bot-f63f42d7.mp4","TUNNELIER":"vid/tunnelier-fd1f9cec.mp4","WHIPLASH":"vid/whiplash-1615e697.mp4","ZAPPAN":"vid/zappan-ea9e409c.mp4"};
+var CARD_VIDS={"PREMIÈRE LIGNE":"vid/premiere-ligne-2e103fe2.mp4","BESOIN DE SOIN ?":"vid/besoin-de-soin-723b903f.mp4","SECOND SOUFFLE":"vid/second-souffle-3efc29bc.mp4","TERRAIN MINÉ":"vid/terrain-mine-210bea1e.mp4","DUEL":"vid/duel-f59d9b3f.mp4","RADAR":"vid/radar-05c086d3.mp4","MULET":"vid/mulet-d7a7d644.mp4","ÉCLAIREUR":"vid/eclaireur-b7fd75ef.mp4","RECYCLEUR":"vid/recycleur-4644fe5c.mp4","DRONE-BOUCLIER":"vid/drone-bouclier-cd835125.mp4","BÉLIER":"vid/belier-d7fe86ef.mp4","BRANCARDIER":"vid/brancardier-e04b0211.mp4","CAMÉLÉON":"vid/cameleon-69c89c40.mp4","COFFRE-FORT":"vid/coffre-fort-a2e9de46.mp4","CONDENSATEUR":"vid/condensateur-a3880017.mp4","COURT-JUS":"vid/court-jus-a1e56e0b.mp4","HÉRISSON":"vid/herisson-237d48db.mp4","MORTIER":"vid/mortier-1089a634.mp4","PASSE-MURAILLE":"vid/passe-muraille-2f767da8.mp4","RICOCHET":"vid/ricochet-664b3c83.mp4","BALISE":"vid/balise-d3e5e73d.mp4","FERRAILLEUR":"vid/ferrailleur-f38e8abd.mp4","SENTINELLE-9":"vid/sentinelle-9-a2d0fd20.mp4","VOLT":"vid/volt-41510e99.mp4","COLIBRI":"vid/colibri-cbb5f810.mp4","EVEN":"vid/even-ef199cd4.mp4","PITRA":"vid/pitra-b79bbfab.mp4","DAMNATION":"vid/damnation-f13336f3.mp4","WATCHER":"vid/watcher-016ba8b9.mp4","MELT":"vid/melt-ec8ad374.mp4","CHAOS":"vid/chaos-3e22c401.mp4","MUCUS":"vid/mucus-0340bd00.mp4","LE MARAIS":"vid/le-marais-34b07035.mp4","RODEUR":"vid/rodeur-c92242db.mp4","LA FORGE":"vid/la-forge-8b0b66b1.mp4","AKRYLIN":"vid/akrylin-c027be3b.mp4","GATEKEEPER":"vid/gatekeeper-21f0660f.mp4","LOUZY":"vid/louzy-121f2a9d.mp4","GOLDY":"vid/goldy-91b78c54.mp4","MATRIARCHE":"vid/matriarche-298a1eb2.mp4","EL-DIABLO":"vid/el-diablo-29e48ede.mp4","AMALGAME":"vid/amalgame-66ad476c.mp4","ARKHAUL":"vid/arkhaul-e6d45842.mp4","BARRAGES":"vid/barrages-07fc51fa.mp4","BRI-KB-ROCK":"vid/bri-kb-rock-95d2f1ef.mp4","BUZZY":"vid/buzzy-6c84f36d.mp4","CASSIS":"vid/cassis-46db0575.mp4","CHEIF 117":"vid/cheif-117-c3134bbf.mp4","CONQUEST":"vid/conquest-803b95f8.mp4","DILUS":"vid/dilus-9ef632eb.mp4","DIMAVERSE":"vid/dimaverse-9fbc3191.mp4","DOZEUR":"vid/dozeur-2f0815e6.mp4","DUMADED":"vid/dumaded-a65172e1.mp4","ELYSIUM":"vid/elysium-00a2a1fa.mp4","EXO-MKI":"vid/exo-mki-59ef3b4d.mp4","EXO-MKVII":"vid/exo-mkvii-d60ace9c.mp4","EXTERMINATION":"vid/extermination-4f67b994.mp4","GAPIX":"vid/gapix-ece1e66e.mp4","GAZELLE":"vid/gazelle-601d2305.mp4","GOTHIKA":"vid/gothika-13c2fdf8.mp4","GRIEVER":"vid/griever-0b641a85.mp4","HAKILX":"vid/hakilx-05ae6927.mp4","HARKO":"vid/harko-4ba37dd7.mp4","HÉROS ENGAGÉ":"vid/heros-engage-535a61a0.mp4","JIPASIS":"vid/jipasis-06b2e2bc.mp4","KRIGER":"vid/kriger-a335b96f.mp4","LACRIUM":"vid/lacrium-19c2fba6.mp4","LARVOTRON":"vid/larvotron-8d21e2c0.mp4","LE COMÈTEUR":"vid/le-cometeur-dfe4ffad.mp4","MAGNEMER":"vid/magnemer-0951f52e.mp4","MARCH":"vid/march-1d6b993d.mp4","MED-POD":"vid/med-pod-12295e8f.mp4","MOG-AI":"vid/mog-ai-d939a3f2.mp4","MOTOKO":"vid/motoko-cf8642ce.mp4","PIGTAIL":"vid/pigtail-5983a01e.mp4","PILE D’ÉNERGIE":"vid/pile-denergie-7f24f68a.mp4","PITTY BELL":"vid/pitty-bell-efb72c02.mp4","POSITRON":"vid/positron-5eb8ba0e.mp4","PRAWN":"vid/prawn-a1485653.mp4","PRÉPARATION":"vid/preparation-0c48fe58.mp4","RAZOPS":"vid/razops-fad98414.mp4","RENFORTS":"vid/renforts-560d2c61.mp4","RHINO":"vid/rhino-dd4c9e37.mp4","RYPEAL":"vid/rypeal-0d885b72.mp4","SABOTAGE":"vid/sabotage-cdd020eb.mp4","SCOPT":"vid/scopt-39575245.mp4","SEEKER":"vid/seeker-f43968df.mp4","SHADOW":"vid/shadow-ac7b1249.mp4","SOUS PRESSION":"vid/sous-pression-af420c07.mp4","STAR-HUNTER":"vid/star-hunter-bec65512.mp4","SYLVERLAKE":"vid/sylverlake-64a1f6c3.mp4","TANDEEM":"vid/tandeem-381a493b.mp4","TECHNOSORUS":"vid/technosorus-343b4a3d.mp4","TOA2":"vid/toa2-9a9dceca.mp4","TORTUGA":"vid/tortuga-de52c9ee.mp4","TRANSPORTEUR":"vid/transporteur-d12e04f4.mp4","TRASH-BOT":"vid/trash-bot-f63f42d7.mp4","TUNNELIER":"vid/tunnelier-fd1f9cec.mp4","WHIPLASH":"vid/whiplash-1615e697.mp4","ZAPPAN":"vid/zappan-ea9e409c.mp4"};
 var CVW={el:null,v:null,t:0,duck:0};
 function cardVidUrl(name){const p=CARD_VIDS[name];return p?CARD_VID_BASE+p:null;}
 function cardVidClose(){
@@ -19284,6 +19349,7 @@ const all=btlAlly(btlOther(c.side)).filter(t=>t.hp>0);
 const dead=btlPredict({skip:c,before:c.plan?c.plan.seq:Infinity});
 const foes=all.filter(t=>!dead.has(t.uid));
 if(!foes.length)return btlValidFoes(c.side);
+if(btlPmOn(c))return btlPmFoes(c,foes);
 const tanks=foes.filter(t=>btlHas(t,'tank'));
 return tanks.length?tanks:foes;
 }
@@ -19809,15 +19875,16 @@ await btlSettle(el);
 return;
 }
 let t=btlCardByUid(p.tgt);
-const okFoes=btlValidFoes(c.side);
+const okFoes=btlPmOn(c)?btlPmFoes(c):btlValidFoes(c.side);
 if(!t||t.hp<=0||(!p.force&&okFoes.indexOf(t)<0))t=okFoes.find(x=>!x.leader)||BTL.S[foe].leader;
 const rhino=!!p.rhino,kr=!!p.kriger;
 if(!rhino&&!kr)await btlLift(el,70);
 const lock=kr?{off(){},arrowOff(){}}:btlLock(c,t,'atk',carry);
 await btlSleep(rhino?300:kr?0:(BTL.instNow?140:420));
 if(!btlOnField(c)){lock.off();return;}
-if(!btlOnField(t))t=btlValidFoes(c.side).find(x=>!x.leader)||BTL.S[foe].leader;
+if(!btlOnField(t))t=(btlPmOn(c)?btlPmFoes(c):btlValidFoes(c.side)).find(x=>!x.leader)||BTL.S[foe].leader;
 const r0=btlRect(el),r1=btlUnitRect(t);
+const pmx=btlPmPhase(c,t);btlCdDischarge(c);
 const tr0=getComputedStyle(el).transform,m0=new DOMMatrix(tr0==='none'?undefined:tr0);
 const dx=(r1.left+r1.width/2)-(r0.left+r0.width/2-m0.e),dy=(r1.top+r1.height/2)-(r0.top+r0.height/2-m0.f);
 const len=Math.hypot(dx,dy)||1,ux=dx/len,uy=dy/len;
@@ -19859,11 +19926,13 @@ btlSpark(rc,cc,.8);btlFlashEl(el,cc,.8,380);
 btlParticles(rc.left+rc.width/2,rc.top+rc.height/2,{n:6,color:cc,dist:34,dur:480,size:5});
 }
 btlAddEnergy(c,dealt+taken);btlAddEnergy(t,dealt+taken);
+const hrz=btlHrHit(c,t,!!counter);btlCdHit(c);
 const tw=btlTween(t,before,t.hp/t.maxHp*100,640);
 const twc=counter?btlTween(c,beforeC,c.hp/c.maxHp*100,640):Promise.resolve();
 await btlSleep(strong?300:210);
 const ret=rhino?Promise.resolve():kg?kg.back():btlAnim(el,[{transform:hit},{transform:'translate(0,0) scale(.97)',offset:.62},{transform:'translate(0,0) scale(1)'}],{duration:480,easing:BTL_E.out}).then(()=>{btlClearAnims(el);el.style.zIndex='';},()=>{});
-await Promise.all([tw,twc]);
+await Promise.all([tw,twc]);if(hrz)await hrz;
+if(pmx)pmx.end();
 if(rh)await rh.done;
 if(t.hp<=0&&t.leader){await btlFinish(c.side);return;}
 if(t.hp<=0&&c.hp<=0){await ret;t._killer=c;c._killer=t;await btlDieBoth(t,c);}
@@ -19871,6 +19940,7 @@ else{
 if(t.hp<=0){t._killer=c;await btlDie(t);}else btlPaint(t);
 if(c.hp<=0){await ret;c._killer=t;await btlDie(c);}else btlPaint(c);
 }
+if(!t.leader&&t.hp<=0&&btlFxN(c)==='BÉLIER'&&btlHas(c,'percee')&&res.dmg>dealt&&!btlGone())await btlBlrExcess(c,r1,res.dmg-dealt);
 if(!t.leader)await btlSnHook(t,c);
 await btlSleep(420);
 }
@@ -20471,7 +20541,7 @@ e.style.left=Math.round(r.left+r.width/2)+'px';e.style.top=Math.round(r.top)+'px
 fx.appendChild(e);setTimeout(()=>e.remove(),1500);
 }
 async function btlDie0(c,defer){
-btlTbGain(c);btlEcGain(c);
+btlTbGain(c);btlEcGain(c);btlBrGain(c);
 btlEvBaroud(c);
 const el=btlUnitEl(c),slot=btlSlotOf(c);
 if(!el||!slot){const Q=BTL&&BTL.S[c.side];if(Q&&!c.leader&&Q.slots[c.slot]===c)Q.slots[c.slot]=null;return;}
@@ -25414,7 +25484,7 @@ return{p:(d.srv.p.module&&d.module&&d.module.name===d.srv.p.module)?mk(d.module)
 }
 function btlModCanUse(side){
 const m=BTL&&BTL.mod&&BTL.mod[side];if(!m||btlGone())return false;
-if(BTL.side!==side||BTL.modTurn[side]===BTL.turn)return false;
+if(BTL.side!==side||BTL.modTurn[side]===BTL.turn||btlCjOff(side))return false;
 if(side==='p'&&BTL.phase!=='plan')return false;
 return BTL.mana[side]>=btlModCostS(side)&&BTL_MODULES[m.name].cands(side).length>0;
 }
@@ -36482,6 +36552,709 @@ document.head.appendChild(st);
 })();
 Object.assign(MUS.sfx.cfiles,{plup:'sfx-plup.mp3',plland:'sfx-plland.mp3',bswave:'sfx-bswave.mp3',ssspark:'sfx-ssspark.mp3',mncrack:'sfx-mncrack.mp3',mnboom:'sfx-mnboom.mp3',duup:'sfx-duup.mp3',duclash:'sfx-duclash.mp3'});
 Object.assign(MUS.sfx.ccards,{'PREMIÈRE LIGNE':['plup','plland'],'BESOIN DE SOIN ?':['bswave'],'SECOND SOUFFLE':['ssspark'],'TERRAIN MINÉ':['mncrack','mnboom'],'DUEL':['duup','duclash']});
+function btlPmOn(c){return!!c&&btlFxN(c)==='PASSE-MURAILLE'&&btlHas(c,'passif');}
+function btlPmFoes(c,list){const all=list||btlAlly(btlOther(c.side)).filter(t=>t.hp>0);return all.some(t=>btlHas(t,'tank'))?all.filter(t=>!t.leader):all;}
+function btlCjOff(side){return!!(BTL&&BTL.cj&&BTL.cj[side]===BTL.turn);}
+function btlStEl(c,cls){const u=btlUnitEl(c);return u&&u.querySelector('.cbt-st.'+cls);}
+function btlStRect(c,cls){const e=btlStEl(c,cls);if(e)return btlRect(e);const r=btlUnitRect(c);return{left:r.left+r.width*(cls==='s-atk'?.1:.7),top:r.bottom-r.width*.25,width:r.width*.2,height:r.width*.2};}
+const BTL_R3={rr:(g,x,y,w,h,r)=>{g.beginPath();g.moveTo(x+r,y);g.lineTo(x+w-r,y);g.quadraticCurveTo(x+w,y,x+w,y+r);g.lineTo(x+w,y+h-r);g.quadraticCurveTo(x+w,y+h,x+w-r,y+h);
+g.lineTo(x+r,y+h);g.quadraticCurveTo(x,y+h,x,y+h-r);g.lineTo(x,y+r);g.quadraticCurveTo(x,y,x+r,y);g.closePath();}};
+function btlR3Once(){const sfx={};return(k,key,tm,at)=>{if(!sfx[k]&&tm>=at){sfx[k]=1;btlSnd(key);}};}
+(function(){
+const css='.btl-cd-on .cbt-st.s-atk{box-shadow:0 0 0 2px #39e6ff,0 0 12px #19c8ff,inset 0 0 6px #8ef3ff;border-radius:4px;animation:btlCdOn 1.2s ease-in-out infinite}'
++'.btl-cd-on.cd2 .cbt-st.s-atk{box-shadow:0 0 0 2.5px #7ff4ff,0 0 18px #19c8ff,0 0 4px #fff,inset 0 0 8px #b9faff}'
++'@keyframes btlCdOn{50%{box-shadow:0 0 0 2px #9ff8ff,0 0 20px #19c8ff,inset 0 0 9px #c8fbff}}'
++'.btl-pm-ph{opacity:.62;filter:drop-shadow(0 0 7px #b46bff) drop-shadow(0 0 2px #e6ccff)}'
++'.btl-cj-off{filter:grayscale(1) brightness(.48) contrast(1.15)}'
++'@media (prefers-reduced-motion:reduce){.btl-cd-on .cbt-st.s-atk{animation:none}}';
+const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
+})();
+async function btlCmlAppel(c){
+if(btlGone()||!btlOnField(c))return;
+const f=btlOther(c.side),t=BTL.S[f].slots[c.slot],ok=!!(t&&t.hp>0&&!t._diePr);
+if(ok){c.atk=Math.max(0,t.atk|0);if(c.ultOn&&c.base)c.base.atk=c.atk;}
+const u=btlUnitEl(c);
+if(!u||btlMlReduced()){if(u&&ok){btlSetStat(u,'s-atk',btlFmtN(c.atk));btlStatPop(u,'s-atk','#5dff9a');}btlPaint(c);return;}
+const r=btlUnitRect(c),cw=r.width,ch=r.height,TAU=BTL_RX.TAU,E=BTL_RX.E,sm=btlRxSm,once=btlR3Once(),parts=[];
+const tr=ok?btlUnitRect(t):(btlSlotEl(f,c.slot)?btlRect(btlSlotEl(f,c.slot)):null);
+const sr=ok?btlStRect(t,'s-atk'):null;
+const T={lift:420,camo0:180,camo1:640,scan0:620,sweep0:820,sweep1:1320,dup:1330,fly0:1460,land:2060,off0:2180,off1:2560,down0:2300,down1:2760,end:2860};
+const L=cw*.3;
+let landed=false;
+u.style.zIndex=62;u.style.willChange='transform,opacity';
+const hx=[],hs=cw*.06;for(let row=-9;row<=9;row++)for(let col=-6;col<=6;col++){const x=col*hs*1.73+(row&1?hs*.866:0),y=row*hs*1.5;if(Math.abs(x)<cw*.56&&Math.abs(y)<ch*.56)hx.push([x,y,Math.random()]);}
+const hexP=(g,x,y,s)=>{g.beginPath();for(let i=0;i<6;i++){const a=Math.PI/6+i*TAU/6;g[i?'lineTo':'moveTo'](x+Math.cos(a)*s,y+Math.sin(a)*s);}g.closePath();};
+try{
+await btlRxRun(T.end,(C,tm,dt)=>{
+const g=C.g;
+once('a','cmshift',tm,40);once('s',ok?'cmscan':'cmfail',tm,T.scan0);if(ok){once('d','cmcopy',tm,T.dup);once('l','cmlock',tm,T.land-30);}once('o','cmshift',tm,T.off0);
+const up=tm<T.down0?E.outC(sm(0,T.lift,tm)):1-E.inOut(sm(T.down0,T.down1,tm));
+const bob=Math.sin(tm/210)*3*up,tilt=Math.sin(tm/330)*5*up,land=tm>T.down1?Math.sin(sm(T.down1,T.end,tm)*Math.PI)*-2:0;
+const y=-L*up+bob+land,sc=1+.16*up;
+u.style.transform='translateY('+y.toFixed(1)+'px) scale('+sc.toFixed(3)+') rotateX('+(tilt*.6).toFixed(1)+'deg) rotateY('+tilt.toFixed(1)+'deg)';
+const camo=sm(T.camo0,T.camo1,tm)*(1-sm(T.off0,T.off1,tm));
+u.style.opacity=String(1-.42*camo);
+const cx=r.left+cw/2,cy=r.top+ch/2+y;
+if(up>.01){g.save();g.globalAlpha=.5*up;const sg=g.createRadialGradient(cx,r.bottom+4,0,cx,r.bottom+4,cw*.62);
+sg.addColorStop(0,'rgba(0,0,0,.75)');sg.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=sg;g.beginPath();g.ellipse(cx,r.bottom+4,cw*(.42+.16*up),cw*.09,0,0,TAU);g.fill();g.restore();
+btlRxGlow(g,'80,255,150',cx,r.bottom+2,cw*.5,.22*up);}
+if(camo>.01){
+g.save();g.translate(cx,cy);g.scale(sc,sc);BTL_R3.rr(g,-cw/2,-ch/2,cw,ch,cw*.07);g.clip();
+const wave=((tm/900)%1.6)-.3;
+hx.forEach(([x,yy,k])=>{const d=(x/cw+yy/ch)*.5+.5,near=Math.max(0,1-Math.abs(d-wave)*5),a=camo*(.18+.55*near+.15*Math.sin(tm/120+k*9));
+if(a<=.02)return;hexP(g,x,yy,hs*.9);g.strokeStyle='rgba(140,255,195,'+Math.min(1,a*.85)+')';g.lineWidth=.8;g.stroke();
+if(near>.55){g.fillStyle='rgba(170,255,215,'+(.08*near*camo)+')';g.fill();}});
+const lg=g.createLinearGradient(-cw,-ch,cw,ch),w0=Math.max(0,Math.min(1,wave));
+lg.addColorStop(Math.max(0,w0-.12),'rgba(255,255,255,0)');lg.addColorStop(w0,'rgba(210,255,235,'+(.35*camo)+')');lg.addColorStop(Math.min(1,w0+.12),'rgba(255,255,255,0)');
+g.globalCompositeOperation='lighter';g.fillStyle=lg;g.fillRect(-cw,-ch,cw*2,ch*2);g.globalCompositeOperation='source-over';
+g.restore();
+g.save();g.translate(cx,cy);g.scale(sc,sc);BTL_R3.rr(g,-cw/2,-ch/2,cw,ch,cw*.07);g.strokeStyle='rgba(110,255,170,'+(.75*camo)+')';g.lineWidth=1.6;g.stroke();g.restore();
+btlRxGlow(g,'70,255,150',cx,cy,cw*.9,.25*camo);
+}
+const sOn=sm(T.scan0,T.scan0+160,tm)*(1-sm(T.dup+120,T.dup+360,tm));
+if(tr&&sOn>.01){
+const ex=cx,ey=cy-ch*.18*sc,sw=sm(T.sweep0,T.sweep1,tm),ly=tr.top+tr.height*sw;
+g.save();g.globalCompositeOperation='lighter';
+const fg=g.createLinearGradient(ex,ey,tr.left+tr.width/2,ly);fg.addColorStop(0,'rgba(140,255,185,'+(.75*sOn)+')');fg.addColorStop(1,'rgba(60,255,140,'+(.28*sOn)+')');
+g.fillStyle=fg;g.beginPath();g.moveTo(ex-2,ey);g.lineTo(tr.left-4,ly-6);g.lineTo(tr.right+4,ly-6);g.lineTo(tr.right+4,ly+2);g.lineTo(tr.left-4,ly+2);g.lineTo(ex+2,ey);g.closePath();g.fill();
+g.strokeStyle='rgba(170,255,205,'+(.7*sOn)+')';g.lineWidth=1;g.beginPath();g.moveTo(ex,ey);g.lineTo(tr.left-4,ly-2);g.moveTo(ex,ey);g.lineTo(tr.right+4,ly-2);g.stroke();
+btlRxGlow(g,'120,255,170',ex,ey,cw*.25,.8*sOn);
+for(let i=0;i<7;i++){const p=((tm/520)+i/7)%1,px=btlRxLerp(ex,tr.left+tr.width*(.15+.7*((i*.37)%1)),p),py=btlRxLerp(ey,ly,p);
+hexP(g,px,py,2.4+2*p);g.strokeStyle='rgba(180,255,210,'+(sOn*(1-p)*.9)+')';g.lineWidth=1;g.stroke();}
+if(sw>0&&sw<1){const bl=g.createLinearGradient(0,ly-14,0,ly+3);bl.addColorStop(0,'rgba(80,255,150,0)');bl.addColorStop(.85,'rgba(120,255,180,'+(.55*sOn)+')');bl.addColorStop(1,'rgba(240,255,245,'+sOn+')');
+g.fillStyle=bl;g.fillRect(tr.left-3,ly-14,tr.width+6,17);btlEvLight(g,'120,255,180',tr.left+tr.width/2,ly,tr.width*.7,.5*sOn);}
+g.restore();
+if(!ok&&tm>T.sweep0&&tm<T.sweep1+200&&Math.random()<.5){const px=tr.left+Math.random()*tr.width,py=tr.top+Math.random()*tr.height;
+btlRxStrokeBolt(g,btlRxBolt(px,py,px+(Math.random()-.5)*26,py+(Math.random()-.5)*26,14,3),'90,255,160',1,.7);}
+if(ok&&sr&&tm>T.sweep1-200){const k=sm(T.sweep1-200,T.dup,tm);btlRxRing(g,sr.left+sr.width/2,sr.top+sr.height/2,sr.width*(.62+.25*Math.sin(tm/60)),1,'120,255,170',k,2.2);
+btlRxGlow(g,'120,255,170',sr.left+sr.width/2,sr.top+sr.height/2,sr.width*1.4,.6*k);}
+}
+if(ok&&sr&&tm>=T.dup&&!landed){
+const dst=btlStRect(c,'s-atk'),ax=sr.left+sr.width/2,ay=sr.top+sr.height/2,bx=dst.left+dst.width/2,by=dst.top+dst.height/2;
+const dupF=sm(T.dup,T.fly0,tm),fly=E.inOut(sm(T.fly0,T.land,tm));
+const ox=(bx-ax)*.06*dupF,oy=-sr.height*.7*dupF;
+const x=btlRxLerp(ax+ox,bx,fly),yy=btlRxLerp(ay+oy,by,fly)-Math.sin(fly*Math.PI)*Math.max(40,Math.abs(by-ay)*.35);
+const zz=1.35+.9*Math.sin(fly*Math.PI),R=Math.max(sr.width,9)*.5*zz;
+if(Math.random()<.8)btlRxEmit(parts,x,yy,0,TAU,1,.03,{rgb:'110,255,170',life:380,g:0,k:'d',w:1.6});
+btlRxGlow(g,'80,255,150',x,yy,R*3.2,.75);
+g.fillStyle='rgba(0,0,0,.4)';BTL_R3.rr(g,x-R+2,yy-R+3,R*2,R*2,R*.3);g.fill();
+const sg=g.createLinearGradient(x,yy-R,x,yy+R);sg.addColorStop(0,'#ffffff');sg.addColorStop(.45,'#d5dbe2');sg.addColorStop(.55,'#aab3bd');sg.addColorStop(1,'#6c7680');
+g.fillStyle=sg;BTL_R3.rr(g,x-R,yy-R,R*2,R*2,R*.3);g.fill();
+g.strokeStyle='rgba(120,255,170,.95)';g.lineWidth=1.8;g.stroke();
+g.fillStyle='rgba(255,255,255,.6)';BTL_R3.rr(g,x-R*.8,yy-R*.85,R*1.6,R*.5,R*.2);g.fill();
+g.fillStyle='#111820';g.font='900 '+Math.round(R*1.25)+'px Orbitron,sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText(String(c.atk),x,yy+R*.08);
+if(tm>=T.land){landed=true;btlSetStat(u,'s-atk',btlFmtN(c.atk));btlStatPop(u,'s-atk','#5dff9a');btlFlashEl(u,'#5dff9a',.8,380);
+btlRxEmit(parts,bx,by,-Math.PI/2,TAU,20,.26,{rgb:'140,255,190',life:520});}
+}
+if(landed){const dst=btlStRect(c,'s-atk'),k=sm(T.land,T.land+420,tm);btlRxRing(g,dst.left+dst.width/2,dst.top+dst.height/2,dst.width*(.5+1.2*k),1,'120,255,170',1-k,2);}
+btlRxParts(g,parts,dt);
+});
+}finally{
+u.style.transform='';u.style.opacity='';u.style.zIndex='';u.style.willChange='';
+if(ok&&!landed&&btlOnField(c)){btlSetStat(u,'s-atk',btlFmtN(c.atk));btlStatPop(u,'s-atk','#5dff9a');}
+if(btlOnField(c))btlPaint(c);
+}
+}
+async function btlRicSparks(c){
+const u=btlUnitEl(c);if(!u||btlMlReduced())return;
+const r=btlUnitRect(c),cw=r.width,parts=[],TAU=BTL_RX.TAU,sm=btlRxSm;
+btlSnd('rcland');btlShake(u,3);
+await btlRxRun(560,(C,tm,dt)=>{
+const g=C.g;
+if(tm<300&&Math.random()<.9){[[r.left+cw*.08,-1],[r.right-cw*.08,1]].forEach(([x,s])=>{
+btlRxEmit(parts,x,r.bottom-3,Math.PI*(s>0?-.12:-.88),.9,3,.42,{rgb:'255,'+(170+Math.random()*60|0)+',70',life:420,g:.0016,w:1.3});});}
+const k=1-sm(0,420,tm);if(k>0){btlRxGlow(g,'255,170,60',r.left+cw*.08,r.bottom-2,cw*.35,.6*k);btlRxGlow(g,'255,170,60',r.right-cw*.08,r.bottom-2,cw*.35,.6*k);
+g.save();g.globalCompositeOperation='lighter';const lg=g.createLinearGradient(r.left,0,r.right,0);lg.addColorStop(0,'rgba(255,190,90,'+k+')');lg.addColorStop(.5,'rgba(255,230,180,'+(.3*k)+')');lg.addColorStop(1,'rgba(255,190,90,'+k+')');
+g.fillStyle=lg;g.fillRect(r.left,r.bottom-2,cw,2.5);g.restore();}
+btlRxParts(g,parts,dt);
+});
+}
+function btlRicShot(from,k){
+return async(src,t)=>{
+if(btlMlReduced())return;
+const tr=btlUnitRect(t),bx=tr.left+tr.width/2,by=tr.top+tr.height/2,TAU=BTL_RX.TAU,sm=btlRxSm,parts=[];
+const ax=from.x,ay=from.y,dx=bx-ax,dy=by-ay,Lg=Math.hypot(dx,dy)||1,nx=-dy/Lg,ny=dx/Lg;
+const pts=[[ax,ay]];
+if(k>0){const z=(k%2?1:-1)*Math.min(90,Lg*.32);pts.push([ax+dx*.45+nx*z,ay+dy*.45+ny*z]);}
+pts.push([bx,by]);
+const segL=[];let tot=0;for(let i=1;i<pts.length;i++){const d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);segL.push(d);tot+=d;}
+const D=Math.max(150,300-k*45),at=f=>{let d=f*tot;for(let i=0;i<segL.length;i++){if(d<=segL[i]||i===segL.length-1){const q=Math.min(1,d/(segL[i]||1));return[btlRxLerp(pts[i][0],pts[i+1][0],q),btlRxLerp(pts[i][1],pts[i+1][1],q),i];}d-=segL[i];}return[bx,by,0];};
+btlSnd(k?'rcbounce':'rcshot');
+let bounced=false;
+await btlRxRun(D+60,(C,tm,dt)=>{
+const g=C.g,f=Math.min(1,tm/D),p=at(f);
+if(k===0&&tm<120){const m=1-tm/120;btlRxGlow(g,'255,200,110',ax,ay,40,m);btlRxGlow(g,'255,255,240',ax,ay,12,m);
+for(let i=0;i<6;i++){const a=i/6*TAU+.3;g.save();g.globalCompositeOperation='lighter';g.strokeStyle='rgba(255,220,150,'+m+')';g.lineWidth=2;g.beginPath();g.moveTo(ax,ay);g.lineTo(ax+Math.cos(a)*18*(1.3-m),ay+Math.sin(a)*18*(1.3-m));g.stroke();g.restore();}}
+if(k>0&&!bounced&&p[2]>=1){bounced=true;btlSnd('rcbounce');btlRxEmit(parts,pts[1][0],pts[1][1],Math.atan2(pts[2][1]-pts[1][1],pts[2][0]-pts[1][0])+Math.PI,2.4,12,.3,{rgb:'255,210,120',life:360});}
+if(k>0&&bounced){const m=1-sm(0,200,tm-D*(segL[0]/tot));if(m>0)btlRxGlow(g,'255,190,90',pts[1][0],pts[1][1],30,m);}
+const tail=0.28;g.save();g.globalCompositeOperation='lighter';g.lineCap='round';
+for(let j=0;j<10;j++){const f0=Math.max(0,f-tail*(j+1)/10),f1=Math.max(0,f-tail*j/10),q0=at(f0),q1=at(f1),a=(1-j/10)*(tm<D?1:1-sm(D,D+60,tm));
+g.strokeStyle='rgba(255,'+(150+70*(1-j/10)|0)+',60,'+(.85*a)+')';g.lineWidth=5.5*(1-j/12);g.beginPath();g.moveTo(q0[0],q0[1]);g.lineTo(q1[0],q1[1]);g.stroke();}
+g.restore();
+if(tm<D){btlRxGlow(g,'255,170,60',p[0],p[1],34,1);btlRxGlow(g,'255,255,230',p[0],p[1],8,1);}
+btlRxParts(g,parts,dt);
+});
+};
+}
+async function btlRicAppel(c){
+if(btlGone()||!btlOnField(c))return;
+await btlRicSparks(c);
+if(btlGone()||!btlOnField(c))return;
+let t=await btlChoose(c,btlLiveAll(btlOther(c.side)).filter(x=>!x.leader),'dmg',2,{arrow:'atk'});
+if(!t||!btlOnField(c))return;
+const ur=btlUnitRect(c);let from={x:ur.left+ur.width/2,y:c.side==='p'?ur.top+4:ur.bottom-4};
+for(let k=0;k<12&&t&&!btlGone();k++){
+const tr=btlUnitRect(t),at={x:tr.left+tr.width/2,y:tr.top+tr.height/2};
+await btlHit(c,t,2,{noRet:k>0,fast:k>0,shot:btlRicShot(from,k)});
+if(btlGone()||t.hp>0)break;
+const L=btlLiveAll(btlOther(c.side)).filter(x=>!x.leader&&x.hp>0&&!x._diePr);
+if(!L.length)break;
+t=btlRnd(L);from=at;
+}
+}
+function btlCjBox(side){return btlQ(side==='p'?'#btlMod':'#btlOMod');}
+function btlCjArcs(f){
+const box=btlCjBox(f);if(!box||box.__cj)return;
+const B0=BTL,cv=document.createElement('canvas'),dpr=Math.min(2,window.devicePixelRatio||1);
+cv.style.cssText='position:fixed;pointer-events:none;z-index:32';btlQ('#btlFx').appendChild(cv);
+box.classList.add('btl-cj-off');box.__cj=cv;
+let last=0,bolts=[];
+const stop=flash=>{cv.remove();box.__cj=null;box.classList.remove('btl-cj-off');
+if(flash&&BTL===B0&&BTL&&!BTL.over){btlFlashEl(box,'#6fd2ff',.9,420);btlSnd('cjon');const r=btlRect(box);btlParticles(r.left+r.width/2,r.top+r.height/2,{n:10,color:'#8fe0ff',dist:40,dur:520,size:4});}};
+const step=now=>{
+if(!BTL||BTL!==B0||BTL.abort||!box.isConnected){stop(false);return;}
+if(BTL.over||!(BTL.cj&&BTL.cj[f]>=BTL.turn)){stop(!BTL.over);return;}
+if(now-last>33){
+last=now;const r=btlRect(box),pad=14,W=r.width+pad*2,H=r.height+pad*2;
+if(cv.width!==Math.ceil(W*dpr)){cv.width=Math.ceil(W*dpr);cv.height=Math.ceil(H*dpr);cv.style.width=W+'px';cv.style.height=H+'px';}
+cv.style.left=(r.left-pad)+'px';cv.style.top=(r.top-pad)+'px';
+const g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+const per=(u2)=>{const p=(u2%1)*2*(r.width+r.height);return p<r.width?[pad+p,pad]:p<r.width+r.height?[pad+r.width,pad+p-r.width]:p<2*r.width+r.height?[pad+r.width-(p-r.width-r.height),pad+r.height]:[pad,pad+r.height-(p-2*r.width-r.height)];};
+if(!bolts.length||Math.random()<.35){bolts=[];const n=3+(Math.random()*2|0);for(let i=0;i<n;i++){const a=Math.random(),a2=a+.08+Math.random()*.22,p0=per(a),p1=per(a2);bolts.push(btlRxBolt(p0[0],p0[1],p1[0],p1[1],16,4));}}
+const fl=.55+.45*Math.random();
+bolts.forEach(b=>btlRxStrokeBolt(g,b,'80,190,255',1.6,fl));
+if(Math.random()<.25){const p0=per(Math.random());btlRxStrokeBolt(g,btlRxBolt(p0[0],p0[1],W/2+(Math.random()-.5)*r.width*.6,H/2+(Math.random()-.5)*r.height*.6,20,4),'140,220,255',1,fl);}
+g.globalCompositeOperation='lighter';const gl=g.createRadialGradient(W/2,H/2,0,W/2,H/2,Math.max(W,H)*.6);gl.addColorStop(0,'rgba(60,160,255,'+(.28*fl)+')');gl.addColorStop(1,'rgba(60,160,255,0)');
+g.fillStyle=gl;g.fillRect(0,0,W,H);g.globalCompositeOperation='source-over';
+}
+requestAnimationFrame(step);
+};
+requestAnimationFrame(step);
+}
+async function btlCjAppel(c){
+if(btlGone()||!btlOnField(c))return;
+const f=btlOther(c.side),has=!!(BTL.mod&&BTL.mod[f]);
+if(has){(BTL.cj||(BTL.cj={p:-9,o:-9}))[f]=BTL.side===c.side?BTL.turn+1:BTL.turn;}
+const box=btlCjBox(f),u=btlUnitEl(c);
+if(!u||btlMlReduced()||!box||box.hidden){if(has)btlCjArcs(f);btlModPaint();return;}
+const r=btlUnitRect(c),cw=r.width,ch=r.height,br=btlRect(box),TAU=BTL_RX.TAU,sm=btlRxSm,once=btlR3Once(),parts=[];
+const sx=r.left+cw/2,sy=c.side==='p'?r.top+ch*.12:r.bottom-ch*.12,tx=br.left+br.width/2,ty=br.top+br.height/2;
+const T={crawl:520,arc0:520,hit:960,arc1:1260,end:1600};
+let bolt=null,hitDone=false;
+await btlRxRun(T.end,(C,tm,dt)=>{
+const g=C.g;
+once('c','cjcharge',tm,0);once('z','cjzap',tm,T.arc0-20);
+const ck=sm(0,200,tm)*(1-sm(T.arc1,T.end,tm));
+if(ck>0&&Math.random()<.8){const per=a=>{const p=(a%1)*2*(cw+ch);return p<cw?[r.left+p,r.top]:p<cw+ch?[r.right,r.top+p-cw]:p<2*cw+ch?[r.right-(p-cw-ch),r.bottom]:[r.left,r.bottom-(p-2*cw-ch)];};
+for(let i=0;i<2;i++){const a=Math.random(),p0=per(a),p1=per(a+.06+Math.random()*.1);btlRxStrokeBolt(g,btlRxBolt(p0[0],p0[1],p1[0],p1[1],18,4),'90,200,255',1.2,ck);}}
+if(ck>0)btlRxGlow(g,'60,170,255',sx,r.top+ch/2,cw*1.1,.35*ck);
+if(tm>=T.arc0&&tm<T.arc1){
+const reach=sm(T.arc0,T.hit,tm),ex=btlRxLerp(sx,tx,reach),ey=btlRxLerp(sy,ty,reach);
+if(!bolt||Math.random()<.6)bolt=btlRxBolt(sx,sy,ex,ey,40,6);
+const a=1-sm(T.arc1-120,T.arc1,tm);
+btlRxStrokeBolt(g,bolt,'90,200,255',2.2,a);if(Math.random()<.5)btlRxStrokeBolt(g,btlRxBolt(sx,sy,ex,ey,60,5),'160,230,255',1,a*.7);
+btlRxGlow(g,'120,210,255',ex,ey,36,.9*a);btlRxGlow(g,'255,255,255',ex,ey,10,a);
+}
+if(!hitDone&&tm>=T.hit){hitDone=true;if(has){btlCjArcs(f);btlModPaint();}btlSnd('cjoff');btlFlashEl(box,'#9fe0ff',1,360);btlShake(box,4);
+btlRxEmit(parts,tx,ty,-Math.PI/2,TAU,26,.34,{rgb:'150,220,255',life:520});}
+if(hitDone){const k=sm(T.hit,T.hit+420,tm);btlRxRing(g,tx,ty,br.width*(.4+.9*k),.55,'110,200,255',1-k,2.4);}
+btlRxParts(g,parts,dt);
+});
+}
+function btlBrGain(d){
+if(!BTL||!d||d.leader)return;
+const L=BTL.S[d.side].leader;
+for(const x of BTL.S[d.side].slots){
+if(!x||x===d||x.hp<=0||x._diePr||btlFxN(x)!=='BRANCARDIER'||!btlHas(x,'passif'))continue;
+if(!L||L.hp<=0)return;
+const real=Math.min(2,L.maxHp-L.hp);if(real<=0)continue;
+const before=L.hp;L.hp+=real;
+(BTL.brQ||(BTL.brQ=[])).push({x,L,real,before});
+}
+}
+async function btlBrFlush(){
+if(!BTL||BTL.abort||!BTL.brQ||!BTL.brQ.length)return;
+const Q=BTL.brQ;BTL.brQ=[];
+for(const q of Q){if(!BTL||BTL.abort)return;if(BTL.over){btlPaint(q.L);continue;}try{await btlBrFx(q);}catch(e){if(e==='abort')throw e;console.error(e);btlPaint(q.L);}}
+}
+async function btlBrFx(q){
+const{x,L,real}=q,lr=btlUnitRect(L),lu=btlUnitEl(L),onF=btlOnField(x),r=onF?btlUnitRect(x):(x._lr||null);
+const done=async()=>{btlFloatNum(lr,'+'+real,'heal');btlStatPop(lu,'s-hp','#4ade80');btlSnd('heal');btlRing(lr,'#4ade80',false);btlFlashEl(lu,'#4ade80',.8,420);
+await btlTween(L,(L.hp-real)/L.maxHp*100,L.hp/L.maxHp*100,560);btlPaint(L);};
+if(!r||btlMlReduced()){await done();return;}
+const cw=r.width,ch=r.height,TAU=BTL_RX.TAU,E=BTL_RX.E,sm=btlRxSm,once=btlR3Once(),parts=[];
+const sx=r.left+cw/2,sy=r.top+ch*.45,tx=lr.left+lr.width/2,ty=lr.top+lr.height/2;
+const T={pulse:700,beam0:560,hit:1080,end:1500};
+let hit=null;
+await btlRxRun(T.end,(C,tm,dt)=>{
+const g=C.g;
+once('p','brpulse',tm,0);once('s','brscan',tm,T.beam0);
+if(onF){const pk=Math.max(0,Math.sin(Math.min(1,tm/T.pulse)*Math.PI*2))*(1-sm(T.hit,T.end,tm))+.25*sm(0,120,tm)*(1-sm(T.hit,T.end,tm));
+for(let i=0;i<3;i++){const pad=3+i*4+pk*5;g.save();g.globalCompositeOperation='lighter';BTL_R3.rr(g,r.left-pad,r.top-pad,cw+pad*2,ch+pad*2,cw*.08+pad);
+g.strokeStyle='rgba('+(i?'70,230,120':'200,255,215')+','+(pk*(i?.45/i:.9))+')';g.lineWidth=i?3:1.6;g.stroke();g.restore();}
+btlRxGlow(g,'70,230,120',sx,r.top+ch/2,cw*1.05,.35*pk);
+if(Math.random()<.5*pk){const a=Math.random()*TAU;btlRxEmit(parts,sx+Math.cos(a)*cw*.55,r.top+ch/2+Math.sin(a)*ch*.55,-Math.PI/2,.6,1,.05,{rgb:'120,255,160',life:600,g:-.0002,k:'d',w:1.5});}}
+const bk=sm(T.beam0,T.beam0+160,tm)*(1-sm(T.hit+80,T.end,tm));
+if(bk>0){const reach=E.outC(sm(T.beam0,T.hit,tm)),ex=btlRxLerp(sx,tx,reach),ey=btlRxLerp(sy,ty,reach),wd=lr.width*.55*reach;
+const dx=ex-sx,dy=ey-sy,Lg=Math.hypot(dx,dy)||1,nx=-dy/Lg,ny=dx/Lg;
+g.save();g.globalCompositeOperation='lighter';
+const fg=g.createLinearGradient(sx,sy,ex,ey);fg.addColorStop(0,'rgba(120,255,160,'+(.65*bk)+')');fg.addColorStop(1,'rgba(60,230,120,'+(.2*bk)+')');
+g.fillStyle=fg;g.beginPath();g.moveTo(sx-nx*3,sy-ny*3);g.lineTo(ex-nx*wd,ey-ny*wd);g.lineTo(ex+nx*wd,ey+ny*wd);g.lineTo(sx+nx*3,sy+ny*3);g.closePath();g.fill();
+for(let i=0;i<5;i++){const p=((tm/380)+i/5)%1;if(p>reach)continue;const px=btlRxLerp(sx,ex,p),py=btlRxLerp(sy,ey,p),hw=3+wd*p;
+g.strokeStyle='rgba(200,255,220,'+(bk*(1-p)*.9)+')';g.lineWidth=1.2;g.beginPath();g.moveTo(px-nx*hw,py-ny*hw);g.lineTo(px+nx*hw,py+ny*hw);g.stroke();}
+g.restore();btlRxGlow(g,'120,255,170',sx,sy,16,bk);}
+if(!hit&&tm>=T.hit){hit=done();btlRxEmit(parts,tx,ty,-Math.PI/2,1.8,16,.2,{rgb:'140,255,170',life:700,g:-.0003,k:'d',w:1.6});}
+if(hit){const k=sm(T.hit,T.hit+400,tm);btlRxRing(g,tx,ty,lr.width*(.35+.6*k),.45,'90,240,140',1-k,2.2);}
+btlRxParts(g,parts,dt);
+});
+if(hit)await hit;else await done();
+}
+async function btlMoPassif(c){
+if(btlGone()||!btlOnField(c))return;
+const f=btlOther(c.side);let t=BTL.S[f].slots[c.slot];if(!t||t.hp<=0||t._diePr)t=BTL.S[f].leader;
+if(!t||t.hp<=0)return;
+const noShot={noRet:true,shot:async()=>{}};
+const u=btlUnitEl(c);
+if(!u||btlMlReduced()){await btlHit(c,t,1,noShot);return;}
+const r=btlUnitRect(c),tr=btlUnitRect(t),cw=r.width,TAU=BTL_RX.TAU,E=BTL_RX.E,sm=btlRxSm,once=btlR3Once(),parts=[],smoke=[];
+const up=c.side==='p'?-1:1;
+const ax=r.left+cw/2,ay=c.side==='p'?r.top+2:r.bottom-2,bx=tr.left+tr.width/2,by=tr.top+tr.height*.5;
+const apex=Math.min(ay,by)-Math.max(cw*1.4,Math.abs(by-ay)*.55);
+const T={squat:180,fire:200,land:1220,end:1250};
+const shell=(g,x,y,ang,s)=>{
+g.save();g.translate(x,y);g.rotate(ang);const L=cw*.32*s,R=cw*.085*s;
+g.fillStyle='rgba(0,0,0,.35)';g.beginPath();g.ellipse(3,4,L*.6,R,0,0,TAU);g.fill();
+[[-1],[1]].forEach(([k])=>{g.fillStyle='#3d4249';g.beginPath();g.moveTo(-L*.42,0);g.lineTo(-L*.62,k*R*1.9);g.lineTo(-L*.5,k*R*1.9);g.lineTo(-L*.22,k*R*.6);g.closePath();g.fill();});
+const gr=g.createLinearGradient(0,-R,0,R);gr.addColorStop(0,'#d7dbe0');gr.addColorStop(.35,'#7c838c');gr.addColorStop(.7,'#3a3f46');gr.addColorStop(1,'#1d2024');
+g.fillStyle=gr;g.beginPath();g.moveTo(-L*.45,-R*.8);g.lineTo(L*.15,-R);g.quadraticCurveTo(L*.55,-R*.9,L*.6,0);g.quadraticCurveTo(L*.55,R*.9,L*.15,R);g.lineTo(-L*.45,R*.8);g.closePath();g.fill();
+const cg=g.createLinearGradient(0,-R,0,R);cg.addColorStop(0,'#ffd29a');cg.addColorStop(.4,'#c0712e');cg.addColorStop(1,'#5a2e0e');g.fillStyle=cg;g.fillRect(L*.02,-R*.98,L*.08,R*1.96);
+g.strokeStyle='rgba(255,255,255,.6)';g.lineWidth=.8;g.beginPath();g.moveTo(-L*.4,-R*.55);g.lineTo(L*.4,-R*.55);g.stroke();
+g.restore();
+};
+const side=ax>innerWidth*.55?-1:1;
+const pos=q=>{const x=btlRxLerp(ax,bx,q)+side*Math.sin(q*Math.PI)*cw*1.5,y=(1-q)*(1-q)*ay+2*(1-q)*q*apex+q*q*by;return[x,y];};
+let boomed=false;
+await btlRxRun(T.end,(C,tm,dt)=>{
+const g=C.g;
+once('f','mofire',tm,T.fire);once('w','mowhistle',tm,T.land-520);
+const rc=sm(0,T.squat,tm)*(1-sm(T.fire+40,T.fire+380,tm));u.style.transform='translateY('+(-up*5*rc).toFixed(1)+'px) scale('+(1-.05*rc).toFixed(3)+','+(1-.08*rc).toFixed(3)+')';
+const mf=sm(T.fire-20,T.fire+30,tm)*(1-sm(T.fire+60,T.fire+280,tm));
+if(mf>0){btlRxGlow(g,'255,170,60',ax,ay,cw*.9,mf);btlRxGlow(g,'255,250,220',ax,ay,cw*.25,mf);}
+if(tm>=T.fire&&!smoke.started){smoke.started=1;for(let i=0;i<10;i++)smoke.push({x:ax+(Math.random()-.5)*cw*.3,y:ay,vx:(Math.random()-.5)*.05,vy:up*(.04+Math.random()*.05),r:cw*.08,age:0,life:900+Math.random()*400});
+btlRxEmit(parts,ax,ay,up<0?-Math.PI/2:Math.PI/2,.9,16,.32,{rgb:'255,190,90',life:420});btlShake(btlQ('#btlPlate'),2);}
+if(tm>=T.fire&&tm<T.land){const q=E.inOut?sm(T.fire,T.land,tm):0,p=pos(q),p2=pos(Math.min(1,q+.02)),ang=Math.atan2(p2[1]-p[1],p2[0]-p[0]);
+if(Math.random()<.9)smoke.push({x:p[0],y:p[1],vx:0,vy:-.01,r:cw*.05,age:0,life:620,k:1});
+if(Math.random()<.7)btlRxEmit(parts,p[0],p[1],ang+Math.PI,.5,1,.08,{rgb:'255,160,60',life:300,g:.0004});
+const ps=1.1+.7*Math.sin(q*Math.PI);btlRxGlow(g,'255,150,50',p[0]-Math.cos(ang)*cw*.14*ps,p[1]-Math.sin(ang)*cw*.14*ps,cw*.35*ps,.85);shell(g,p[0],p[1],ang,ps);}
+for(let i=smoke.length-1;i>=0;i--){const s=smoke[i];s.age+=dt;if(s.age>s.life){smoke.splice(i,1);continue;}s.x+=s.vx*dt;s.y+=s.vy*dt;const k=s.age/s.life,R=s.r*(1+k*2.2);
+const sg=g.createRadialGradient(s.x,s.y,0,s.x,s.y,R);sg.addColorStop(0,'rgba('+(s.k?'90,84,80':'120,112,104')+','+(.45*(1-k))+')');sg.addColorStop(1,'rgba(60,56,52,0)');g.fillStyle=sg;g.beginPath();g.arc(s.x,s.y,R,0,TAU);g.fill();}
+if(!boomed&&tm>=T.land){boomed=true;btlSnd('moboom');btlShake(btlQ('#btlPlate'),6);
+btlRxEmit(parts,bx,by,-Math.PI/2,TAU,44,.45,{rgb:'255,180,70',life:720});btlRxEmit(parts,bx,by,-Math.PI/2,2.6,10,.3,{k:'p',g:.0013,life:900,sz:cw*.1});
+for(let i=0;i<12;i++)smoke.push({x:bx+(Math.random()-.5)*tr.width*.5,y:by+(Math.random()-.5)*tr.height*.3,vx:(Math.random()-.5)*.06,vy:-.03-Math.random()*.04,r:cw*.1,age:0,life:1100+Math.random()*500});}
+btlRxParts(g,parts,dt);
+});
+u.style.transform='';
+const tail=btlRxRun(900,(C,tm,dt)=>{
+const g=C.g,k=btlRxSm(0,900,tm),fb=1-btlRxSm(0,560,tm);
+if(fb>0){const R=tr.width*(.55+.75*(1-fb));const fg=g.createRadialGradient(bx,by,0,bx,by,R);fg.addColorStop(0,'rgba(255,250,220,'+fb+')');fg.addColorStop(.3,'rgba(255,190,80,'+(.9*fb)+')');fg.addColorStop(.7,'rgba(220,70,20,'+(.6*fb)+')');fg.addColorStop(1,'rgba(80,20,10,0)');
+g.globalCompositeOperation='lighter';g.fillStyle=fg;g.beginPath();g.arc(bx,by,R,0,TAU);g.fill();g.globalCompositeOperation='source-over';}
+btlRxRing(g,bx,by+tr.height*.25,tr.width*(.3+1.3*k),.35,'255,150,60',1-k,2.6);
+for(let i=smoke.length-1;i>=0;i--){const s=smoke[i];s.age+=dt;if(s.age>s.life){smoke.splice(i,1);continue;}s.x+=s.vx*dt;s.y+=s.vy*dt;const q=s.age/s.life,R=s.r*(1+q*2);
+const sg=g.createRadialGradient(s.x,s.y,0,s.x,s.y,R);sg.addColorStop(0,'rgba(70,62,58,'+(.5*(1-q))+')');sg.addColorStop(1,'rgba(40,36,34,0)');g.fillStyle=sg;g.beginPath();g.arc(s.x,s.y,R,0,TAU);g.fill();}
+if(Math.random()<.6)btlRxEmit(parts,bx+(Math.random()-.5)*tr.width*.6,by,-Math.PI/2,.8,1,.06,{rgb:'255,'+(120+Math.random()*80|0)+',40',life:700,g:-.00015,k:'d',w:1.2});
+btlRxParts(g,parts,dt);
+}).catch(()=>{});
+await btlHit(c,t,1,noShot);
+await tail;
+}
+async function btlCdPassif(c){
+if(btlGone()||!btlOnField(c)||c.cdA===BTL.turn)return;
+c.atk+=2;c.cdB=(c.cdB||0)+2;if(c.ultOn&&c.base)c.base.atk+=2;
+const u=btlUnitEl(c);
+const show=()=>{const uu=btlUnitEl(c);if(!uu)return;uu.classList.add('btl-cd-on');uu.classList.toggle('cd2',c.cdB>=4);btlSetStat(uu,'s-atk',btlFmtN(c.atk));btlStatPop(uu,'s-atk','#39e6ff');btlPaint(c);};
+if(!u||btlMlReduced()){show();return;}
+const r=btlUnitRect(c),cw=r.width,ch=r.height,cx=r.left+cw/2,cy=r.top+ch/2,TAU=BTL_RX.TAU,sm=btlRxSm,once=btlR3Once(),parts=[];
+const src=[];for(let i=0;i<6;i++){const a=-Math.PI/2+(i-2.5)*.55+(Math.random()-.5)*.2,R=cw*(1.5+Math.random()*.5);src.push([cx+Math.cos(a)*R*1.1,cy+Math.sin(a)*R*.9,i*70]);}
+const T={conv:760,flash:820,end:1300};
+let shown=false;
+await btlRxRun(T.end,(C,tm,dt)=>{
+const g=C.g;
+once('c','cdcharge',tm,0);once('f','cdfull',tm,T.flash-20);
+btlRxVignette(g,C.W,C.H,cx,cy,cw,.7*sm(0,200,tm)*(1-sm(T.flash,T.end,tm)));
+src.forEach(([x,y,d])=>{const t0=d,k=sm(t0,t0+360,tm),a=(1-sm(T.conv,T.flash+60,tm));if(k<=0||a<=0)return;
+const ex=btlRxLerp(x,cx,k),ey=btlRxLerp(y,cy,k);btlRxStrokeBolt(g,btlRxBolt(x,y,ex,ey,30,5),'57,230,255',1.4,a*(.6+.4*Math.random()));
+btlRxGlow(g,'120,240,255',x,y,14,.7*a);});
+for(let i=0;i<3;i++){const k=((tm/520)+i/3)%1,a=sm(80,300,tm)*(1-sm(T.conv,T.flash,tm));btlRxRing(g,cx,cy+ch*.15,cw*(1.3-k*.9),.38,'57,230,255',a*k,2);}
+btlRxGlow(g,'57,230,255',cx,cy,cw*(.6+.5*sm(0,T.conv,tm)),.55*sm(0,T.conv,tm)*(1-sm(T.flash,T.end,tm)));
+if(!shown&&tm>=T.flash){shown=true;show();btlFlashEl(u,'#7ff4ff',1,420);btlRxEmit(parts,cx,cy,-Math.PI/2,TAU,26,.32,{rgb:'150,245,255',life:520});}
+if(shown){const k=sm(T.flash,T.flash+380,tm);btlRxRing(g,cx,cy,cw*(.4+1.1*k),.9,'120,240,255',1-k,2.4);btlRxGlow(g,'230,255,255',cx,cy,cw*.5,(1-k)*.9);}
+btlRxParts(g,parts,dt);
+});
+if(!shown)show();
+}
+function btlCdDischarge(c){
+if(!c||!c.cdB||btlFxN(c)!=='CONDENSATEUR'||btlMlReduced())return;
+const u=btlUnitEl(c);if(!u)return;btlSnd('cdshot');
+const parts=[],TAU=BTL_RX.TAU;
+btlRxRun(700,(C,tm,dt)=>{
+const g=C.g,r=btlRect(u),cw=r.width,ch=r.height,cx=r.left+cw/2,cy=r.top+ch/2,a=1-btlRxSm(350,700,tm);
+for(let i=0;i<3;i++){const a0=Math.random()*TAU,a1=a0+(Math.random()-.5)*1.4;btlRxStrokeBolt(g,btlRxBolt(cx+Math.cos(a0)*cw*.5,cy+Math.sin(a0)*ch*.5,cx+Math.cos(a1)*cw*.75,cy+Math.sin(a1)*ch*.65,22,4),'57,230,255',1.3,a*(.5+.5*Math.random()));}
+btlRxGlow(g,'57,230,255',cx,cy,cw*.9,.55*a);
+if(Math.random()<.5)btlRxEmit(parts,cx,cy,Math.random()*TAU,.4,2,.2,{rgb:'160,245,255',life:300});
+btlRxParts(g,parts,dt);
+}).catch(()=>{});
+}
+function btlCdHit(c){
+if(!BTL||!c)return;c.cdA=BTL.turn;if(!c.cdB)return;
+c.atk=Math.max(0,c.atk-c.cdB);if(c.ultOn&&c.base)c.base.atk=Math.max(0,c.base.atk-c.cdB);c.cdB=0;
+const u=btlUnitEl(c);if(u){u.classList.remove('btl-cd-on','cd2');btlSetStat(u,'s-atk',btlFmtN(c.atk));btlStatPop(u,'s-atk','#39e6ff');}
+}
+function btlPmPhase(c,t){
+if(!btlPmOn(c)||!t||t.leader||btlHas(t,'tank'))return null;
+const tanks=btlField(btlOther(c.side)).filter(x=>btlHas(x,'tank'));if(!tanks.length)return null;
+const u=btlUnitEl(c);if(!u)return null;
+btlSnd('pmphase');u.classList.add('btl-pm-ph');
+if(!btlMlReduced()){
+const parts=[],TAU=BTL_RX.TAU,sm=btlRxSm;
+btlRxRun(1250,(C,tm,dt)=>{
+const g=C.g,a=sm(0,160,tm)*(1-sm(1000,1250,tm));
+tanks.forEach((x,i)=>{const tr=btlUnitRect(x),tx=tr.left+tr.width/2,ty=tr.top+tr.height/2;
+for(let k=0;k<3;k++){const q=((tm/600)+k/3+i*.17)%1;btlRxRing(g,tx,ty,tr.width*(.15+.6*q),tr.height/tr.width,'180,110,255',a*(1-q),1.8);}
+g.save();g.globalCompositeOperation='lighter';BTL_R3.rr(g,tr.left,tr.top,tr.width,tr.height,tr.width*.08);g.strokeStyle='rgba(200,150,255,'+(.6*a)+')';g.lineWidth=1.5;g.stroke();g.restore();
+btlRxGlow(g,'160,90,255',tx,ty,tr.width*.8,.3*a);});
+const ur=btlRect(u);btlRxGlow(g,'170,100,255',ur.left+ur.width/2,ur.top+ur.height/2,ur.width*.9,.45*a);
+if(Math.random()<.6*a)btlRxEmit(parts,ur.left+Math.random()*ur.width,ur.top+Math.random()*ur.height,-Math.PI/2,TAU,1,.03,{rgb:'200,150,255',life:420,g:0,k:'d',w:1.5});
+btlRxParts(g,parts,dt);
+}).catch(()=>{});
+}
+return{end(){u.classList.remove('btl-pm-ph');if(BTL&&!BTL.abort&&u.isConnected)btlFlashEl(u,'#c79bff',.6,300);}};
+}
+function btlR3Lite(){return document.documentElement.classList.contains('rl-lite');}
+function btlR3Dpr(){return btlR3Lite()?1:Math.min(2,window.devicePixelRatio||1);}
+function btlR3Div(css,tag){const d=document.createElement(tag||'div');d.style.cssText=css;btlQ('#btlFx').appendChild(d);return d;}
+function btlR3Cv(w,h){const dpr=btlR3Dpr(),cv=document.createElement('canvas');cv.width=Math.ceil(w*dpr);cv.height=Math.ceil(h*dpr);const g=cv.getContext('2d');g.scale(dpr,dpr);return{cv,g};}
+const BTL_R3L={x:-.6,y:-.8};
+function btlBlrLens(S,blur,bri,mask){
+const f='blur('+blur+'px) brightness('+bri+') contrast(1.14) saturate(.9)';
+return btlR3Div('position:fixed;left:0;top:0;width:'+S+'px;height:'+S+'px;margin:'+(-S/2)+'px 0 0 '+(-S/2)+'px;pointer-events:none;z-index:30;border-radius:50%;opacity:0;will-change:transform,opacity;'+
+'-webkit-backdrop-filter:'+f+';backdrop-filter:'+f+';-webkit-mask-image:'+mask+';mask-image:'+mask);
+}
+const BTL_BLR_RING='radial-gradient(closest-side,transparent 50%,#000 68%,#000 80%,transparent 100%)';
+const BTL_BLR_HAZE='radial-gradient(closest-side,#000 0%,rgba(0,0,0,.55) 55%,transparent 100%)';
+async function btlBlrBoom(lr,lite){
+const x=lr.left+lr.width/2,y=lr.top+lr.height/2,S=lr.width*2,TAU=BTL_RX.TAU,sm=btlRxSm,E=BTL_RX.E,parts=[];
+const d=lite?null:btlBlrLens(S,3.5,1.2,BTL_BLR_RING);
+btlRxEmit(parts,x,y,0,TAU,30,.2,{k:'d',rgb:'150,156,168',life:560,g:0,w:.75});
+btlRxEmit(parts,x,y,0,TAU,10,.26,{k:'p',col:'#3a3f47',life:520,g:.0004,sz:lr.width*.05});
+try{
+await btlRxRun(500,(C,tm,dt)=>{
+const g=C.g,q=E.outC(sm(0,480,tm)),sc=.2+1*q,a=1-sm(220,500,tm),r=S*.5*.74*sc;
+if(d){d.style.transform='translate('+x+'px,'+y+'px) scale('+sc+')';d.style.opacity=a;}
+g.globalCompositeOperation='lighter';
+g.strokeStyle='rgba(235,245,255,'+(.38*a)+')';g.lineWidth=1.6;g.beginPath();g.arc(x,y,r,0,TAU);g.stroke();
+g.strokeStyle='rgba(255,255,255,'+(.5*a)+')';g.lineWidth=.8;g.beginPath();g.arc(x-1,y-1,r*.97,Math.PI*1.05,Math.PI*1.75);g.stroke();
+g.globalCompositeOperation='source-over';
+g.strokeStyle='rgba(0,8,20,'+(.25*a)+')';g.lineWidth=2;g.beginPath();g.arc(x+1.5,y+2,r*.95,0,TAU);g.stroke();
+if(lite){g.fillStyle='rgba(220,235,255,'+(.06*a)+')';g.beginPath();g.arc(x,y,r,0,TAU);g.fill();}
+btlRxParts(g,parts,dt);
+});
+}finally{if(d)d.remove();}
+}
+async function btlBlrExcess(c,from,n){
+const L=BTL.S[btlOther(c.side)].leader;if(btlGone()||!L||L.hp<=0||n<=0)return;
+const opt={noRet:true,shot:async()=>{},strong:true};
+if(btlMlReduced()){await btlHit(c,L,n,opt);return;}
+const lr=btlUnitRect(L),ax=from.left+from.width/2,ay=from.top+from.height/2,bx=lr.left+lr.width/2,by=lr.top+lr.height/2;
+const ang=Math.atan2(by-ay,bx-ax),TAU=BTL_RX.TAU,E=BTL_RX.E,sm=btlRxSm,parts=[],cw=from.width,lite=btlR3Lite(),S=cw*1.3;
+const front=lite?null:btlBlrLens(S,3,1.16,BTL_BLR_RING),body=lite?null:btlBlrLens(S,1.5,1.06,BTL_BLR_HAZE);
+const ws=[];for(let i=0;i<12;i++)ws.push({o:(Math.random()-.5)*1.6,l:.5+Math.random()*.9,ph:Math.random()*6.3,d:Math.random()*.4,w:.6+Math.random()*1.2});
+btlSnd('blrwave');
+try{
+await btlRxRun(760,(C,tm,dt)=>{
+const g=C.g,q=E.inOut(sm(0,700,tm)),x=btlRxLerp(ax,bx,q),y=btlRxLerp(ay,by,q),grow=.75+.45*q,fade=sm(0,90,tm)*(1-sm(650,760,tm));
+const place=(d,back,sc,a)=>{if(!d)return;d.style.transform='translate('+(x-Math.cos(ang)*back)+'px,'+(y-Math.sin(ang)*back)+'px) rotate('+ang+'rad) scale('+(sc*.62)+','+sc+')';d.style.opacity=a;};
+place(front,0,grow,fade);place(body,cw*.45,grow*.9,fade*.85);
+const rx=S*.5*.62*grow*.74,ry=S*.5*grow*.74;
+g.save();g.translate(x,y);g.rotate(ang);
+if(lite){g.fillStyle='rgba(220,235,255,'+(.07*fade)+')';g.beginPath();g.ellipse(0,0,rx,ry,0,0,TAU);g.fill();}
+g.strokeStyle='rgba(0,8,20,'+(.24*fade)+')';g.lineWidth=2.4;g.beginPath();g.ellipse(-3,0,rx*.95,ry*.95,0,-1.15,1.15);g.stroke();
+g.globalCompositeOperation='lighter';
+g.strokeStyle='rgba(230,242,255,'+(.34*fade)+')';g.lineWidth=1.7;g.beginPath();g.ellipse(0,0,rx,ry,0,-1.3,1.3);g.stroke();
+g.strokeStyle='rgba(255,255,255,'+(.6*fade)+')';g.lineWidth=.8;g.beginPath();g.ellipse(1.5,0,rx,ry,0,-.75,.75);g.stroke();
+g.lineCap='round';
+ws.forEach(w=>{const a=fade*(1-w.d)*.2,y0=w.o*ry*.8,len=w.l*cw*1.4;
+g.strokeStyle='rgba(225,235,248,'+a+')';g.lineWidth=w.w;g.beginPath();g.moveTo(-rx*.35,y0);
+for(let s=1;s<=9;s++){const u=s/9;g.lineTo(-rx*.35-u*len,y0+Math.sin(w.ph+u*4.5+tm/70)*cw*.06*u);}g.stroke();});
+g.restore();g.globalCompositeOperation='source-over';
+if(Math.random()<.85)btlRxEmit(parts,x-Math.cos(ang)*rx*.4,y-Math.sin(ang)*rx*.4,ang+Math.PI,1.7,2,.09,{k:'d',rgb:'140,146,158',life:560,g:0,w:.7});
+if(Math.random()<.16)btlRxEmit(parts,x,y,ang+Math.PI,1.1,1,.13,{k:'p',col:'#3a3f47',life:440,g:.0005,sz:cw*.05});
+btlRxParts(g,parts,dt);
+});
+}finally{if(front)front.remove();if(body)body.remove();}
+btlShake(btlQ('#btlPlate'),7);btlSnd('blrhit');
+const boom=btlBlrBoom(lr,lite).catch(()=>{});
+await btlHit(c,L,n,opt);await boom;
+}
+function btlHrSpike(g,s,k,hot){
+const L=s.L*k;if(L<.6)return;
+const nx=s.nx,ny=s.ny,px=-ny,py=nx,w=s.w*(.55+.45*Math.min(1,k)),bx=s.x,by=s.y,tx=bx+nx*L,ty=by+ny*L;
+const ax=bx+px*w,ay=by+py*w,cx=bx-px*w,cy=by-py*w,dA=px*BTL_R3L.x+py*BTL_R3L.y;
+const tri=(x1,y1,x2,y2,x3,y3)=>{g.beginPath();g.moveTo(x1,y1);g.lineTo(x2,y2);g.lineTo(x3,y3);g.closePath();};
+const face=(x1,y1,t)=>{t=Math.max(0,Math.min(1,t));const e=Math.pow(t,1.3),r=6+62*e,gg=7+66*e,b=10+80*e;
+const gr=g.createLinearGradient(bx,by,tx,ty);
+gr.addColorStop(0,'rgb('+Math.min(255,r+170*hot|0)+','+Math.min(255,gg+52*hot|0)+','+(b+6*hot|0)+')');
+gr.addColorStop(.42,'rgb('+(r|0)+','+(gg|0)+','+(b|0)+')');
+gr.addColorStop(1,'rgb('+Math.min(255,r+30|0)+','+Math.min(255,gg+34|0)+','+Math.min(255,b+44|0)+')');
+g.fillStyle=gr;tri(x1,y1,tx,ty,bx,by);g.fill();};
+face(ax,ay,.32+.68*dA);face(cx,cy,.32-.68*dA);
+g.strokeStyle='rgba(0,0,0,.65)';g.lineWidth=.6;tri(ax,ay,tx,ty,cx,cy);g.stroke();
+g.globalCompositeOperation='lighter';
+g.strokeStyle='rgba(205,220,245,'+(.2+.25*Math.abs(dA))+')';g.lineWidth=.6;g.beginPath();g.moveTo(bx+nx*L*.12,by+ny*L*.12);g.lineTo(tx,ty);g.stroke();
+const lx=dA>0?ax:cx,ly=dA>0?ay:cy;
+g.strokeStyle='rgba(255,255,255,'+(.32*Math.abs(dA))+')';g.lineWidth=.6;g.beginPath();g.moveTo(lx+(tx-lx)*.2,ly+(ty-ly)*.2);g.lineTo(tx,ty);g.stroke();
+const mx=(lx+bx)/2,my=(ly+by)/2;g.fillStyle='rgba(200,215,240,'+(.16*Math.abs(dA))+')';tri(mx+(lx-mx)*.5,my+(ly-my)*.5,tx,ty,mx,my);g.fill();
+if(k>.8&&dA*(nx*BTL_R3L.y-ny*BTL_R3L.x)>-.2&&(nx*BTL_R3L.x+ny*BTL_R3L.y)>-.3){g.fillStyle='rgba(255,255,255,.5)';g.beginPath();g.arc(tx-nx*.8,ty-ny*.8,.7,0,BTL_RX.TAU);g.fill();}
+if(hot>.05)btlEvLight(g,'255,100,25',bx,by,w*2.4,.7*hot);
+g.globalCompositeOperation='source-over';
+}
+function btlHrHit(c,t,counter){
+if(t.leader||btlFxN(t)!=='HÉRISSON'||!btlHas(t,'passif'))return null;
+const beforeC=c.hp/c.maxHp*100,real=Math.min(2,c.hp+c.df),ap=btlApplyDmg(c,2);
+btlAddEnergy(c,real);btlAddEnergy(t,real);
+if(c.hp<=0)btlXOn(c);
+const show=()=>{if(!BTL||BTL.abort)return;const ce=btlUnitEl(c),sl=btlSlotOf(c);btlShowDmg(c,sl?btlRect(sl):btlUnitRect(c),ce,ap,false);btlFlashEl(ce,'#ff6a3a',.9,320);};
+if(btlMlReduced()){show();return counter?null:btlTween(c,beforeC,c.hp/c.maxHp*100,480);}
+const tr=btlUnitRect(t),cr=btlUnitRect(c),tx=tr.left+tr.width/2,ty=tr.top+tr.height/2,cx=cr.left+cr.width/2,cy=cr.top+cr.height/2;
+const toC=Math.atan2(cy-ty,cx-tx),TAU=BTL_RX.TAU,sm=btlRxSm,E=BTL_RX.E,parts=[],cw=tr.width,ch=tr.height,x0=tr.left,y0=tr.top,rr=cw*.07,sp=[];
+const add=(x,y,nx,ny)=>{nx+=(Math.random()-.5)*.22;ny+=(Math.random()-.5)*.22;const l=Math.hypot(nx,ny)||1;nx/=l;ny/=l;
+const a=Math.atan2(y-ty,x-tx),dd=Math.abs(Math.atan2(Math.sin(a-toC),Math.cos(a-toC)))/Math.PI;
+sp.push({x:x-nx*1.5,y:y-ny*1.5,nx,ny,L:cw*(.085+Math.random()*.055),w:cw*(.042+Math.random()*.014),d:dd*130+Math.random()*25});};
+const step=cw*.16,nT=Math.max(4,Math.round((cw-2*rr)/step)),nS=Math.max(5,Math.round((ch-2*rr)/step)),K=Math.SQRT1_2;
+for(let i=0;i<nT;i++){const xx=x0+rr+(cw-2*rr)*(i+.5)/nT;add(xx,y0,0,-1);add(xx,y0+ch,0,1);}
+for(let i=0;i<nS;i++){const yy=y0+rr+(ch-2*rr)*(i+.5)/nS;add(x0,yy,-1,0);add(x0+cw,yy,1,0);}
+[[x0+rr,y0+rr,-1,-1],[x0+cw-rr,y0+rr,1,-1],[x0+rr,y0+ch-rr,-1,1],[x0+cw-rr,y0+ch-rr,1,1]].forEach(q=>add(q[0]+q[2]*rr*K,q[1]+q[3]*rr*K,q[2]*K,q[3]*K));
+sp.sort((a,b)=>a.y-b.y);
+btlSnd('hrspike');
+let shownD=false;
+const anim=btlRxRun(800,(C,tm,dt)=>{
+const g=C.g,ret=1-E.inC(sm(520,760,tm));
+const lava=.75*sm(0,60,tm)*(1-sm(380,720,tm));
+if(lava>.01){g.globalCompositeOperation='lighter';BTL_R3.rr(g,x0,y0,cw,ch,rr);
+g.strokeStyle='rgba(255,90,20,'+(.18*lava)+')';g.lineWidth=7;g.stroke();g.strokeStyle='rgba(255,170,80,'+(.55*lava)+')';g.lineWidth=1.6;g.stroke();g.globalCompositeOperation='source-over';}
+const ks=sp.map(s=>{const u=sm(s.d,s.d+150,tm);return(u<1?1-Math.pow(1-u,3)+Math.sin(u*Math.PI)*.16:1)*ret;});
+g.fillStyle='rgba(0,0,0,.42)';
+sp.forEach((s,i)=>{const k=ks[i];if(k<=.02)return;const L=s.L*k,w=s.w,px=-s.ny,py=s.nx,ox=2,oy=2.6;
+g.beginPath();g.moveTo(s.x+px*w+ox,s.y+py*w+oy);g.lineTo(s.x+s.nx*L+ox*1.6,s.y+s.ny*L+oy*1.6);g.lineTo(s.x-px*w+ox,s.y-py*w+oy);g.closePath();g.fill();});
+sp.forEach((s,i)=>{const k=ks[i];if(k>.02)btlHrSpike(g,s,k,Math.max(.22,1-sm(s.d,s.d+420,tm)));});
+if(!shownD&&tm>=120){shownD=true;btlFlashEl(btlUnitEl(c),'#ff6a3a',.9,320);btlShake(btlUnitEl(t),2.5);
+sp.forEach(s=>{if(Math.random()<.35)btlRxEmit(parts,s.x+s.nx*s.L,s.y+s.ny*s.L,Math.atan2(s.ny,s.nx),.8,1,.2,{rgb:'255,140,60',life:320});});
+btlRxEmit(parts,tx,ty,-Math.PI/2,TAU,6,.18,{k:'p',col:'#0b0d11',g:.0012,life:560,sz:cw*.045});}
+if(shownD===true&&tm>=460){shownD=2;show();}
+btlRxParts(g,parts,dt);
+}).then(()=>{if(shownD!==2)show();},()=>{});
+return counter?anim:Promise.all([anim,btlTween(c,beforeC,c.hp/c.maxHp*100,520)]);
+}
+function btlCfSteel(D){
+const key=D+'_'+btlR3Dpr();if(btlCfSteel.k===key)return btlCfSteel.c;
+const{cv,g}=btlR3Cv(D,D),R=D/2,TAU=BTL_RX.TAU;
+let gr=g.createRadialGradient(R*.62,R*.5,R*.05,R,R,R);gr.addColorStop(0,'#e4e8ed');gr.addColorStop(.55,'#a0a9b4');gr.addColorStop(1,'#56606b');
+g.fillStyle=gr;g.beginPath();g.arc(R,R,R,0,TAU);g.fill();
+for(let r=1.5;r<R;r+=.8){g.strokeStyle='rgba('+(Math.random()<.5?'255,255,255':'0,0,0')+','+(Math.random()*.07).toFixed(3)+')';g.lineWidth=.5;g.beginPath();g.arc(R,R,r,0,TAU);g.stroke();}
+if(g.createConicGradient){const cg=g.createConicGradient(-.7,R,R);
+[[0,0],[.07,.3],[.15,0],[.5,0],[.57,.2],[.65,0],[1,0]].forEach(s=>cg.addColorStop(s[0],'rgba(255,255,255,'+s[1]+')'));
+g.fillStyle=cg;g.beginPath();g.arc(R,R,R,0,TAU);g.fill();}
+btlCfSteel.k=key;btlCfSteel.c=cv;return cv;
+}
+function btlCfCyl(g,x0,y0,x1,y1,w,pal){
+const dx=x1-x0,dy=y1-y0,l=Math.hypot(dx,dy)||1,px=-dy/l,py=dx/l,lit=px*BTL_R3L.x+py*BTL_R3L.y>0?1:-1;
+const gr=g.createLinearGradient(x0+px*w*lit,y0+py*w*lit,x0-px*w*lit,y0-py*w*lit);
+gr.addColorStop(0,pal[0]);gr.addColorStop(.25,pal[1]);gr.addColorStop(.6,pal[2]);gr.addColorStop(1,pal[3]);
+g.fillStyle=gr;g.beginPath();g.moveTo(x0+px*w,y0+py*w);g.lineTo(x1+px*w,y1+py*w);g.lineTo(x1-px*w,y1-py*w);g.lineTo(x0-px*w,y0-py*w);g.closePath();g.fill();
+}
+function btlCfBall(g,x,y,r,c0,c1,c2){const gr=g.createRadialGradient(x+BTL_R3L.x*r*.4,y+BTL_R3L.y*r*.4,r*.05,x,y,r);gr.addColorStop(0,c0);gr.addColorStop(.5,c1);gr.addColorStop(1,c2);g.fillStyle=gr;g.beginPath();g.arc(x,y,r,0,BTL_RX.TAU);g.fill();}
+const BTL_CF_STEEL=['#2a2f35','#eef1f4','#8c949e','#30353c'],BTL_CF_BRASS=['#4a300c','#fff1c4','#c49335','#5c3b0e'];
+function btlCfDoor(g,W,D,st){
+const R=D/2,cx=W/2,cy=W/2,TAU=BTL_RX.TAU;
+g.clearRect(0,0,W,W);
+for(const yy of[-R*.52,R*.52]){const gr=g.createLinearGradient(0,cy+yy-R*.09,0,cy+yy+R*.09);gr.addColorStop(0,'#d9dee4');gr.addColorStop(.45,'#7a828d');gr.addColorStop(1,'#22262b');
+g.fillStyle=gr;BTL_R3.rr(g,cx-R*1.22,cy+yy-R*.085,R*.5,R*.17,R*.04);g.fill();g.strokeStyle='rgba(0,0,0,.5)';g.lineWidth=.7;g.stroke();}
+for(let i=0;i<10;i++){const a=i/10*TAU+TAU/20;if(Math.abs(Math.atan2(Math.sin(a-Math.PI),Math.cos(a-Math.PI)))<.5)continue;
+const d=Math.max(0,Math.min(1,(st.bolt-i*.06)/.46)),r1=R*(1.22-.36*d),ca=Math.cos(a),sa=Math.sin(a),bw=R*.075;
+g.fillStyle='rgba(0,0,0,.45)';g.beginPath();g.arc(cx+ca*r1+1.2,cy+sa*r1+1.8,bw*1.05,0,TAU);g.fill();
+btlCfCyl(g,cx+ca*R*.82,cy+sa*R*.82,cx+ca*r1,cy+sa*r1,bw,BTL_CF_STEEL);
+btlCfBall(g,cx+ca*r1,cy+sa*r1,bw,'#ffffff','#a6aeb8','#3a4048');}
+g.fillStyle='rgba(0,0,0,.35)';g.beginPath();g.arc(cx+1.5,cy+2,R,0,TAU);g.fill();
+let gr=g.createLinearGradient(cx-R,cy-R,cx+R,cy+R);gr.addColorStop(0,'#f6f8fa');gr.addColorStop(.45,'#8f98a3');gr.addColorStop(1,'#1b1f24');
+g.fillStyle=gr;g.beginPath();g.arc(cx,cy,R,0,TAU);g.fill();
+gr=g.createLinearGradient(cx-R,cy-R,cx+R,cy+R);gr.addColorStop(0,'#1d2126');gr.addColorStop(.5,'#6c7480');gr.addColorStop(1,'#eef1f4');
+g.fillStyle=gr;g.beginPath();g.arc(cx,cy,R*.9,0,TAU);g.fill();
+g.drawImage(btlCfSteel(D),cx-R*.86,cy-R*.86,R*1.72,R*1.72);
+g.lineWidth=1.2;g.strokeStyle='rgba(0,0,0,.55)';g.beginPath();g.arc(cx+.6,cy+.6,R*.62,0,TAU);g.stroke();
+g.strokeStyle='rgba(255,255,255,.55)';g.beginPath();g.arc(cx-.6,cy-.6,R*.62,0,TAU);g.stroke();
+for(let i=0;i<16;i++){const a=i/16*TAU;btlCfBall(g,cx+Math.cos(a)*R*.75,cy+Math.sin(a)*R*.75,R*.032,'#ffffff','#9aa3ae','#2e333a');}
+const sp=st.wheel;
+for(let i=0;i<4;i++){const a=sp+i*Math.PI/2,ca=Math.cos(a),sa=Math.sin(a);
+btlCfCyl(g,cx+ca*R*.1,cy+sa*R*.1,cx+ca*R*.5,cy+sa*R*.5,R*.045,BTL_CF_BRASS);
+btlCfBall(g,cx+ca*R*.54,cy+sa*R*.54,R*.075,'#fffbe6','#d9a640','#4e320b');}
+gr=g.createLinearGradient(cx-R*.4,cy-R*.4,cx+R*.4,cy+R*.4);gr.addColorStop(0,'#fff4cf');gr.addColorStop(.4,'#d3a03f');gr.addColorStop(1,'#5a3a0d');
+g.strokeStyle='rgba(0,0,0,.45)';g.lineWidth=R*.085;g.beginPath();g.arc(cx+1.2,cy+1.6,R*.36,0,TAU);g.stroke();
+g.strokeStyle=gr;g.lineWidth=R*.075;g.beginPath();g.arc(cx,cy,R*.36,0,TAU);g.stroke();
+g.strokeStyle='rgba(255,250,225,.8)';g.lineWidth=R*.018;g.beginPath();g.arc(cx,cy,R*.38,Math.PI*1.05,Math.PI*1.6);g.stroke();
+btlCfBall(g,cx,cy,R*.14,'#fffbe6','#d2a03e','#4a2f0a');
+if(st.sheen>0){g.save();g.beginPath();g.arc(cx,cy,R,0,TAU);g.clip();g.globalCompositeOperation='lighter';
+const sx=cx-R*1.6+st.sheen*R*3.2,sg=g.createLinearGradient(sx-R*.35,cy-R,sx+R*.35,cy+R);
+sg.addColorStop(0,'rgba(255,255,255,0)');sg.addColorStop(.5,'rgba(255,255,255,.32)');sg.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=sg;g.fillRect(cx-R,cy-R,D,D);g.restore();}
+}
+function btlCfBack(g,W,D){
+const R=D/2,cx=W/2,cy=W/2,TAU=BTL_RX.TAU;
+let gr=g.createLinearGradient(cx-R,cy-R,cx+R,cy+R);gr.addColorStop(0,'#9aa2ad');gr.addColorStop(.5,'#4a515b');gr.addColorStop(1,'#1a1d22');
+g.fillStyle=gr;g.beginPath();g.arc(cx,cy,R,0,TAU);g.fill();
+g.fillStyle='#2b3037';g.beginPath();g.arc(cx,cy,R*.86,0,TAU);g.fill();
+for(let i=0;i<4;i++){const a=i*Math.PI/2+.4;btlCfCyl(g,cx,cy,cx+Math.cos(a)*R*.8,cy+Math.sin(a)*R*.8,R*.07,BTL_CF_STEEL);}
+g.fillStyle='#7c6630';g.beginPath();for(let i=0;i<24;i++){const a=i/24*TAU,r=i%2?R*.2:R*.26;g.lineTo(cx+Math.cos(a)*r,cy+Math.sin(a)*r);}g.closePath();g.fill();
+btlCfBall(g,cx,cy,R*.14,'#ffe9a8','#b8862e','#3e2808');
+}
+function btlCfPlate(w,h,ox,oy,R){
+const{cv,g}=btlR3Cv(w,h),TAU=BTL_RX.TAU,rr=Math.min(w,h)*.08;
+let gr=g.createLinearGradient(0,0,w,h);gr.addColorStop(0,'#6f7883');gr.addColorStop(.5,'#3e454e');gr.addColorStop(1,'#22262c');
+g.fillStyle=gr;BTL_R3.rr(g,0,0,w,h,rr);g.fill();
+g.save();BTL_R3.rr(g,0,0,w,h,rr);g.clip();
+for(let y=0;y<h;y+=.9){g.fillStyle='rgba('+(Math.random()<.5?'255,255,255':'0,0,0')+','+(Math.random()*.06).toFixed(3)+')';g.fillRect(0,y,w,.6);}
+g.restore();
+g.lineWidth=1.4;g.strokeStyle='rgba(255,255,255,.4)';g.beginPath();g.moveTo(rr,1);g.lineTo(w-rr,1);g.moveTo(1,rr);g.lineTo(1,h-rr);g.stroke();
+g.strokeStyle='rgba(0,0,0,.6)';g.beginPath();g.moveTo(rr,h-1);g.lineTo(w-rr,h-1);g.moveTo(w-1,rr);g.lineTo(w-1,h-rr);g.stroke();
+[[1,1],[w-1,1],[1,h-1],[w-1,h-1]].forEach(p=>{const x=p[0]+(p[0]<w/2?1:-1)*w*.1,y=p[1]+(p[1]<h/2?1:-1)*w*.1,r=w*.045;
+g.fillStyle='rgba(0,0,0,.45)';g.beginPath();g.arc(x+1,y+1.4,r*1.1,0,TAU);g.fill();
+const hg=g.createLinearGradient(x-r,y-r,x+r,y+r);hg.addColorStop(0,'#f3f5f8');hg.addColorStop(.5,'#8a929c');hg.addColorStop(1,'#2b3036');
+g.fillStyle=hg;g.beginPath();for(let i=0;i<6;i++){const a=i/6*TAU+Math.PI/6;g.lineTo(x+Math.cos(a)*r,y+Math.sin(a)*r);}g.closePath();g.fill();});
+gr=g.createLinearGradient(ox-R*1.2,oy-R*1.2,ox+R*1.2,oy+R*1.2);gr.addColorStop(0,'#15181c');gr.addColorStop(.5,'#5b636d');gr.addColorStop(1,'#e6eaee');
+g.fillStyle='rgba(0,0,0,.5)';g.beginPath();g.arc(ox+1,oy+1.5,R*1.17,0,TAU);g.fill();
+g.fillStyle=gr;g.beginPath();g.arc(ox,oy,R*1.16,0,TAU);g.fill();
+gr=g.createLinearGradient(ox-R,oy-R,ox+R,oy+R);gr.addColorStop(0,'#e9edf1');gr.addColorStop(.5,'#6a727d');gr.addColorStop(1,'#16191d');
+g.fillStyle=gr;g.beginPath();g.arc(ox,oy,R*1.07,0,TAU);g.fill();
+g.globalCompositeOperation='destination-out';g.beginPath();g.arc(ox,oy,R*1.0,0,TAU);g.fill();g.globalCompositeOperation='source-over';
+const hx=ox-R*1.18;
+for(const yy of[-R*.52,R*.52]){btlCfCyl(g,hx,oy+yy-R*.19,hx,oy+yy+R*.19,R*.085,BTL_CF_STEEL);btlCfBall(g,hx,oy+yy-R*.2,R*.06,'#ffffff','#9aa3ae','#2e333a');}
+return cv;
+}
+function btlCfVault(R){
+const D=R*2,{cv,g}=btlR3Cv(D,D),TAU=BTL_RX.TAU;
+let gr=g.createRadialGradient(R,R*1.05,R*.05,R,R,R);gr.addColorStop(0,'#6a4a14');gr.addColorStop(.5,'#2a1d08');gr.addColorStop(1,'#080604');
+g.fillStyle=gr;g.beginPath();g.arc(R,R,R,0,TAU);g.fill();
+for(let i=1;i<=4;i++){const r=R*(1-i*.16);g.strokeStyle='rgba(255,200,110,'+(.05+i*.03)+')';g.lineWidth=1;g.beginPath();g.arc(R,R*(1-i*.02),r,0,TAU);g.stroke();}
+const bar=(x,y,w,h)=>{const t=h*.45;
+let b=g.createLinearGradient(x,y,x,y+h);b.addColorStop(0,'#fff2b8');b.addColorStop(.5,'#e0a93a');b.addColorStop(1,'#7a4f10');
+g.fillStyle=b;g.beginPath();g.moveTo(x+t,y);g.lineTo(x+w-t,y);g.lineTo(x+w,y+h);g.lineTo(x,y+h);g.closePath();g.fill();
+g.strokeStyle='rgba(255,255,230,.8)';g.lineWidth=.7;g.beginPath();g.moveTo(x+t,y+.4);g.lineTo(x+w-t,y+.4);g.stroke();
+g.strokeStyle='rgba(60,35,5,.7)';g.beginPath();g.moveTo(x,y+h);g.lineTo(x+w,y+h);g.stroke();};
+const bw=R*.46,bh=R*.16,by=R*1.42;
+[[-1.5,0],[-.5,0],[.5,0],[-1,-1],[0,-1],[-.5,-2]].forEach(p=>bar(R+p[0]*bw*.98+bw*.02,by+p[1]*bh*1.02,bw*.96,bh));
+return cv;
+}
+async function btlCfBaroud(c){
+if(btlGone())return;
+const f=btlOther(c.side);
+const sl=btlSlotEl(c.side,c.slot),r=sl?btlRect(sl):(c._lr||null);
+if(r&&!btlMlReduced()){
+const lite=btlR3Lite(),w=r.width,h=r.height,D=w*.8,R=D/2,W=D*1.4,ox=w/2,oy=h/2,cx=r.left+ox,cy=r.top+oy;
+const TAU=BTL_RX.TAU,E=BTL_RX.E,sm=btlRxSm,once=btlR3Once(),parts=[],els=[];
+const pr=btlPileRect(f),px=pr.left+pr.width/2,py=pr.top+pr.height/2;
+const T={in:320,spin0:340,spin1:1000,bolt0:880,bolt1:1220,pop:1260,open0:1300,open1:1800,beam0:1700,beam1:2120,bfade:2360,out0:2300,end:2560};
+const box=btlR3Div('position:fixed;left:'+r.left+'px;top:'+r.top+'px;width:'+w+'px;height:'+h+'px;pointer-events:none;z-index:30;perspective:'+(w*4.2)+'px;perspective-origin:50% 50%;opacity:0;will-change:transform,opacity');
+els.push(box);
+const vault=btlCfVault(R);vault.style.cssText='position:absolute;left:'+(ox-R)+'px;top:'+(oy-R)+'px;width:'+D+'px;height:'+D+'px';box.appendChild(vault);
+const plate=btlCfPlate(w,h,ox,oy,R);plate.style.cssText='position:absolute;left:0;top:0;width:'+w+'px;height:'+h+'px;filter:drop-shadow(0 3px 5px rgba(0,0,0,.6))';box.appendChild(plate);
+const door=document.createElement('div'),pin=W/2-R*1.18;
+door.style.cssText='position:absolute;left:'+(ox-W/2)+'px;top:'+(oy-W/2)+'px;width:'+W+'px;height:'+W+'px;transform-style:preserve-3d;transform-origin:'+pin+'px 50%;will-change:transform';
+box.appendChild(door);
+const TH=D*.022,NL=lite?4:8;
+for(let i=1;i<=NL;i++){const e=document.createElement('div');
+e.style.cssText='position:absolute;left:'+(W/2-R)+'px;top:'+(W/2-R)+'px;width:'+D+'px;height:'+D+'px;border-radius:50%;transform:translateZ('+(-i*TH*8/NL)+'px);background:radial-gradient(circle,#16191d 55%,'+(i%2?'#59616b':'#4a525c')+' 88%,#1a1d22 100%)';
+door.appendChild(e);}
+const back=btlR3Cv(W,W);btlCfBack(back.g,W,D);back.cv.style.cssText='position:absolute;left:0;top:0;width:'+W+'px;height:'+W+'px;transform:translateZ('+(-TH*8)+'px) rotateY(180deg);backface-visibility:hidden;-webkit-backface-visibility:hidden';door.appendChild(back.cv);
+const front=btlR3Cv(W,W);front.cv.style.cssText='position:absolute;left:0;top:0;width:'+W+'px;height:'+W+'px;transform:translateZ(.5px);backface-visibility:hidden;-webkit-backface-visibility:hidden';door.appendChild(front.cv);
+const ctrl={x:(cx+px)/2+(py-cy)*.18,y:Math.min(cy,py)-w*.9},curve=u=>({x:(1-u)*(1-u)*cx+2*(1-u)*u*ctrl.x+u*u*px,y:(1-u)*(1-u)*cy+2*(1-u)*u*ctrl.y+u*u*py});
+try{
+await btlRxRun(T.end,(C,tm,dt)=>{
+const g=C.g;
+once('a','cfwheel',tm,T.spin0);once('b','cfopen',tm,T.bolt1-80);once('c','cfgold',tm,T.beam0);
+const ap=E.outC(sm(0,T.in,tm)),vis=ap*(1-sm(T.out0,T.end,tm));
+box.style.opacity=vis;box.style.transform='translateY('+((1-ap)*-h*.12)+'px) scale('+(.86+.14*ap)+')';
+const op=sm(T.open0,T.open1,tm),ang=116*(1-Math.pow(1-op,3)),popZ=6*sm(T.bolt1,T.pop,tm);
+door.style.transform='translateZ('+popZ+'px) rotateY('+(-ang)+'deg)';
+btlCfDoor(front.g,W,D,{wheel:E.inOut(sm(T.spin0,T.spin1,tm))*Math.PI*3,bolt:sm(T.bolt0,T.bolt1,tm),sheen:op>0?op:0});
+if(tm>=T.in&&!once.land){once.land=1;btlShake(btlQ('#btlPlate'),3);btlRxEmit(parts,cx,cy+h*.45,-Math.PI/2,2.6,14,.12,{k:'d',rgb:'150,150,160',life:520,g:0,w:.8});}
+if(tm>=T.bolt0&&!once.sp){once.sp=1;btlRxEmit(parts,cx,cy,-Math.PI/2,TAU,10,.16,{rgb:'255,220,150',life:300});}
+if(tm>=T.pop-30&&!once.air){once.air=1;
+for(let i=0;i<26;i++){const a=i/26*TAU;btlRxEmit(parts,cx+Math.cos(a)*R*1.05,cy+Math.sin(a)*R*1.05,a,.5,1,.14,{k:'d',rgb:'215,225,235',life:420,g:0,w:1.1});}}
+const gl=sm(T.open0,T.open0+300,tm)*(1-sm(T.bfade,T.end,tm));
+if(gl>.01){btlRxGlow(g,'255,190,70',cx,cy,w*1.25,.85*gl);btlRxGlow(g,'255,248,215',cx,cy,R*.9,gl);
+g.save();g.globalCompositeOperation='lighter';
+for(let i=0;i<12;i++){const a=i/12*TAU+tm/1100,L=w*(.85+.3*Math.sin(tm/110+i*1.7)),sp2=.06+.03*Math.sin(i*2.3);
+const rg=g.createLinearGradient(cx,cy,cx+Math.cos(a)*L,cy+Math.sin(a)*L);rg.addColorStop(0,'rgba(255,225,140,'+(.3*gl)+')');rg.addColorStop(1,'rgba(255,200,90,0)');
+g.fillStyle=rg;g.beginPath();g.moveTo(cx,cy);g.lineTo(cx+Math.cos(a-sp2)*L,cy+Math.sin(a-sp2)*L);g.lineTo(cx+Math.cos(a+sp2)*L,cy+Math.sin(a+sp2)*L);g.closePath();g.fill();}
+g.restore();
+if(Math.random()<.5*gl)btlRxEmit(parts,cx+(Math.random()-.5)*R,cy+(Math.random()-.5)*R,-Math.PI/2,1.4,1,.05,{k:'d',rgb:'255,215,120',life:600,g:-.00002,w:1});}
+if(tm>=T.beam0){const q=E.inOut(sm(T.beam0,T.beam1,tm)),bf=1-sm(T.beam1+60,T.bfade,tm),N=30;
+if(bf>.01&&q>.005){
+const path=()=>{g.beginPath();for(let i=0;i<=N;i++){const p=curve(q*i/N);g[i?'lineTo':'moveTo'](p.x,p.y);}};
+g.globalCompositeOperation='lighter';g.lineCap='round';g.lineJoin='round';
+g.strokeStyle='rgba(255,180,60,'+(.16*bf)+')';g.lineWidth=w*.2;path();g.stroke();
+g.strokeStyle='rgba(255,210,110,'+(.42*bf)+')';g.lineWidth=w*.08;path();g.stroke();
+g.strokeStyle='rgba(255,252,235,'+(.95*bf)+')';g.lineWidth=w*.028;path();g.stroke();
+g.globalCompositeOperation='source-over';
+const hd=curve(q);if(q<.995){btlRxGlow(g,'255,200,80',hd.x,hd.y,w*.5,.9*bf);btlRxGlow(g,'255,255,235',hd.x,hd.y,w*.14,bf);}
+if(Math.random()<.9)btlRxEmit(parts,hd.x,hd.y,0,TAU,2,.04,{rgb:'255,225,140',life:460,g:0,k:'d',w:1.3});
+btlRxGlow(g,'255,240,190',cx,cy,w*.35,bf*(1-q*.5));}
+if(q>=.995&&!once.pile){once.pile=1;const pe=btlQ(f==='p'?'#btlMPile':'#btlOPile');if(pe)btlFlashEl(pe,'#ffd26a',.95,420);
+btlRxEmit(parts,px,py,0,TAU,18,.22,{rgb:'255,215,120',life:460,g:0});}}
+btlRxParts(g,parts,dt);
+});
+}finally{els.forEach(e=>e.remove());}
+}
+if(!btlGone())await btlDraw(f);
+}
+{const _tbf0=btlTbFlush;btlTbFlush=async function(){await _tbf0.apply(this,arguments);await btlBrFlush();};}
+BTL_CARD_FX['CAMÉLÉON']={appel:btlCmlAppel};
+BTL_CARD_FX['RICOCHET']={appel:btlRicAppel};
+BTL_CARD_FX['COURT-JUS']={appel:btlCjAppel};
+BTL_CARD_FX['BRANCARDIER']={passif:{quand:'mort',run:async()=>{}}};
+BTL_CARD_FX['MORTIER']={passif:{quand:'fin',run:btlMoPassif}};
+BTL_CARD_FX['CONDENSATEUR']={passif:{quand:'fin',run:btlCdPassif}};
+BTL_CARD_FX['PASSE-MURAILLE']={passif:{quand:'attaque',run:async()=>{}}};
+BTL_CARD_FX['HÉRISSON']={passif:{quand:'attaque',run:async()=>{}}};
+BTL_CARD_FX['COFFRE-FORT']={baroud:btlCfBaroud};
+Object.assign(BTL_CARD_KW,{'CAMÉLÉON':['appel'],'RICOCHET':['appel'],'COURT-JUS':['appel'],'BRANCARDIER':['passif'],'MORTIER':['passif'],'CONDENSATEUR':['passif'],'PASSE-MURAILLE':['passif'],
+'BÉLIER':['percee'],'HÉRISSON':['tank','passif'],'COFFRE-FORT':['tank','baroud']});
+Object.assign(CARD_FX_TXT,{
+'CAMÉLÉON':[['appel','prend l’ATQ de la carte ennemie en face. Case vide : il garde son 1.']],
+'RICOCHET':[['appel','inflige 2 dégâts à une carte ennemie ciblée. Si elle est détruite, il recommence sur une autre carte ennemie, au hasard.']],
+'COURT-JUS':[['appel','l’adversaire ne peut pas utiliser son module pendant son prochain tour.']],
+'BRANCARDIER':[['passif','chaque fois qu’une autre de tes cartes est détruite, ton chef d’escouade récupère 2 PV.']],
+'MORTIER':[['passif','à la fin de ton tour, inflige 1 dégât à la carte ennemie en face. Case vide : 1 dégât au chef adverse.']],
+'CONDENSATEUR':[['passif','à la fin de ton tour, s’il n’a pas attaqué, gagne +2 ATQ. Le bonus est perdu après sa prochaine attaque.']],
+'PASSE-MURAILLE':[['passif','ignore les Tanks : peut attaquer n’importe quelle carte ennemie (mais pas le chef tant qu’un Tank est là).']],
+'BÉLIER':[['percee','s’il détruit une carte en attaquant, les dégâts en trop touchent le chef adverse.']],
+'HÉRISSON':[['tank','doit être attaquée en priorité.'],['passif','toute carte qui l’attaque subit 2 dégâts, même si elle le détruit.']],
+'COFFRE-FORT':[['tank','doit être attaquée en priorité.'],['baroud','l’adversaire pioche une carte.']]
+});
+Object.assign(MUS.sfx.cfiles,{cmshift:'sfx-cmshift.mp3',cmscan:'sfx-cmscan.mp3',cmcopy:'sfx-cmcopy.mp3',cmlock:'sfx-cmlock.mp3',cmfail:'sfx-cmfail.mp3',
+rcland:'sfx-rcland.mp3',rcshot:'sfx-rcshot.mp3',rcbounce:'sfx-rcbounce.mp3',cjcharge:'sfx-cjcharge.mp3',cjzap:'sfx-cjzap.mp3',cjoff:'sfx-cjoff.mp3',cjon:'sfx-cjon.mp3',
+brpulse:'sfx-brpulse.mp3',brscan:'sfx-brscan.mp3',mofire:'sfx-mofire.mp3',mowhistle:'sfx-mowhistle.mp3',moboom:'sfx-moboom.mp3',cdcharge:'sfx-cdcharge.mp3',cdfull:'sfx-cdfull.mp3',cdshot:'sfx-cdshot.mp3',
+pmphase:'sfx-pmphase.mp3',blrwave:'sfx-blrwave.mp3',blrhit:'sfx-blrhit.mp3',hrspike:'sfx-hrspike.mp3',cfwheel:'sfx-cfwheel.mp3',cfopen:'sfx-cfopen.mp3',cfgold:'sfx-cfgold.mp3'});
+Object.assign(MUS.sfx.ccards,{'CAMÉLÉON':['cmshift','cmscan','cmcopy','cmlock','cmfail'],'RICOCHET':['rcland','rcshot','rcbounce'],'COURT-JUS':['cjcharge','cjzap','cjoff','cjon'],
+'BRANCARDIER':['brpulse','brscan'],'MORTIER':['mofire','mowhistle','moboom'],'CONDENSATEUR':['cdcharge','cdfull','cdshot'],'PASSE-MURAILLE':['pmphase'],'BÉLIER':['blrwave','blrhit'],
+'HÉRISSON':['hrspike'],'COFFRE-FORT':['cfwheel','cfopen','cfgold']});
 (function(){
 const LIST=[
 'btlTrigger',
@@ -36498,7 +37271,8 @@ const LIST=[
 'btlDmFireTick',
 'btlEcFlush',
 'btlRhinoRun',
-'btlKrigerGo'
+'btlKrigerGo',
+'btlBlrExcess'
 ];
 LIST.forEach(n=>{
 const f0=window[n];if(typeof f0!=='function')return;
@@ -37752,7 +38526,7 @@ cv.style.cssText='position:absolute;left:0;top:0;width:'+W+'px;height:'+H+'px;z-
 root.insertBefore(cv,root.firstChild);
 }catch(e){console.error(e);}
 }
-var DEFI_CH={"ARKHAUL":[{"k":"play","n":2},{"k":"heal","n":15},{"k":"draw","n":2},{"k":"combat","n":1,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"heal","n":8,"o":1,"w":1},{"k":"appel","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"JIPASIS":[{"k":"play","n":2},{"k":"heal","n":15},{"k":"appel","n":3},{"k":"combat","n":1,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"heal","n":8,"o":1,"w":1},{"k":"play","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"alive"}],"HARKO":[{"k":"play","n":2},{"k":"baroud","n":2},{"k":"atk","n":4},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"BRI-KB-ROCK":[{"k":"play","n":2},{"k":"heal","n":9,"t":"Soigne {n} PV à ton chef avec le Baroud de BRI-KB-ROCK"},{"k":"def","n":3},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":3,"c":"deck"}],"BUZZY":[{"k":"play","n":2},{"k":"heal","n":6},{"k":"stay","n":4},{"k":"combat","n":1,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"heal","n":5,"o":1,"w":1},{"k":"stay","n":8,"w":1},{"k":"win","n":2,"c":"field"}],"TECHNOSORUS":[{"k":"play","n":2},{"k":"atk0","n":3},{"k":"kill","n":3},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"lkill","n":1}],"HYPPER":[{"k":"play","n":2},{"k":"taken","n":12},{"k":"def","n":4},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"taken","n":8,"o":1,"w":1},{"k":"stay","n":6,"w":1},{"k":"win","n":2,"c":"alive"}],"DILUS":[{"k":"play","n":2},{"k":"appel","n":3,"t":"Pioche {n} cartes grâce à l’Appel de DILUS"},{"k":"draw","n":2},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"appel","n":2,"t":"Pioche {n} cartes grâce à DILUS dans un même combat et gagne-le","o":1,"w":1},{"k":"play","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"KRIGER":[{"k":"play","n":2},{"k":"dmgL","n":6},{"k":"atk","n":4},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"dmgL","n":6,"o":1,"w":1},{"k":"lkill","n":1},{"k":"win","n":3,"c":"play"}],"SCOPT":[{"k":"play","n":2},{"k":"atk0","n":3},{"k":"dmg","n":12},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmgL","n":4,"o":1,"w":1}],"DUMADED":[{"k":"play","n":2},{"k":"passif","n":6},{"k":"dmg","n":6},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"passif","n":5,"o":1,"w":1},{"k":"kill","n":1,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"LACRIUM":[{"k":"play","n":2},{"k":"atk0","n":3},{"k":"kill","n":3},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"dmg","n":8,"o":1,"w":1},{"k":"lkill","n":1}],"RAZOPS":[{"k":"play","n":2},{"k":"shield","n":12},{"k":"def","n":3},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"shield","n":6,"o":1,"w":1},{"k":"appel","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"alive"}],"FENCY":[{"k":"play","n":2},{"k":"taken","n":12},{"k":"stay","n":5},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"taken","n":10,"o":1,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"EXO-MKI":[{"k":"play","n":2},{"k":"baroud","n":2},{"k":"draw","n":2},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"atk","n":3,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"GOTHIKA":[{"k":"play","n":2},{"k":"dmg","n":15},{"k":"kill","n":3},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmg","n":8,"o":1,"w":1},{"k":"appel","n":2,"o":1,"w":1}],"TORTUGA":[{"k":"play","n":2},{"k":"shield","n":5,"t":"TORTUGA gagne {n} DEF grâce à son Passif"},{"k":"taken","n":12},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"dfMax","n":6,"o":1,"w":1},{"k":"stay","n":6,"w":1},{"k":"win","n":2,"c":"field"}],"ELYSIUM":[{"k":"play","n":2},{"k":"baroud","n":2},{"k":"dmg","n":10},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"SCOOT":[{"k":"play","n":2},{"k":"atk","n":5},{"k":"kill","n":3},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmgL","n":3,"o":1,"w":1},{"k":"win","n":2,"c":"alive"}],"POUNDER":[{"k":"play","n":2},{"k":"dmg","n":15},{"k":"taken","n":10},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"dmg","n":8,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"PITTY BELL":[{"k":"play","n":2},{"k":"atk","n":5},{"k":"draw","n":2},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"atk","n":3,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmgL","n":3,"o":1,"w":1}],"SOSFOR":[{"k":"play","n":2},{"k":"def","n":4},{"k":"kill","n":3},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"stay","n":6,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"alive"}],"GAST":[{"k":"play","n":2},{"k":"dmg","n":12},{"k":"die","n":2},{"k":"combat","n":1,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"atk","n":3,"o":1,"w":1},{"k":"kill","n":1,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"TANDEEM":[{"k":"play","n":2},{"k":"shield","n":8,"t":"TANDEEM gagne {n} DEF grâce aux cartes Tech jouées"},{"k":"def","n":4},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"shield","n":6,"t":"TANDEEM gagne {n} DEF grâce aux Tech dans un même combat et tu gagnes","o":1,"w":1},{"k":"dfMax","n":8,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"MARCH":[{"k":"play","n":2},{"k":"appel","n":3,"t":"Change de module {n} fois avec l’Appel de MARCH"},{"k":"draw","n":2},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"play","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"GATEKEEPER":[{"k":"play","n":2},{"k":"taken","n":15},{"k":"def","n":4},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"taken","n":10,"o":1,"w":1},{"k":"stay","n":6,"w":1},{"k":"win","n":2,"c":"alive"}],"KEEPER":[{"k":"play","n":2},{"k":"taken","n":12},{"k":"kill","n":2},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"taken","n":8,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"FL-1":[{"k":"play","n":2},{"k":"atk0","n":3},{"k":"dmgL","n":4},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"dmgL","n":4,"o":1,"w":1},{"k":"lkill","n":1}],"PRAWN":[{"k":"play","n":3},{"k":"baroud","n":3,"t":"Pioche {n} cartes grâce au Baroud de PRAWN"},{"k":"draw","n":3},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"EXO-MKV":[{"k":"play","n":3},{"k":"atk0","n":4},{"k":"kill","n":4},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"lkill","n":1}],"DOZEUR":[{"k":"play","n":3},{"k":"appel","n":4,"t":"Renvoie {n} cartes de la main adverse dans son deck avec DOZEUR"},{"k":"draw","n":3},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"EXO-MKIV":[{"k":"play","n":3},{"k":"atk0","n":4},{"k":"dmg","n":20},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"dmg","n":10,"o":1,"w":1},{"k":"dmgL","n":6,"o":1,"w":1}],"CATER-PILLARD":[{"k":"play","n":3},{"k":"taken","n":20},{"k":"def","n":6},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"taken","n":12,"o":1,"w":1},{"k":"stay","n":7,"w":1},{"k":"win","n":3,"c":"alive"}],"EXO-MKX":[{"k":"play","n":3},{"k":"taken","n":20},{"k":"kill","n":3},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"taken","n":12,"o":1,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"SYLVERLAKE":[{"k":"play","n":3},{"k":"appel","n":3},{"k":"kill","n":3,"of":["ANAKA","KOTAMA"],"t":"Détruis {n} cartes ennemies avec les jetons ANAKA et KOTAMA"},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"kill","n":2,"of":["ANAKA","KOTAMA"],"t":"Détruis {n} cartes ennemies avec ANAKA et KOTAMA dans un même combat et gagne-le","o":1,"w":1},{"k":"appel","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"CASSIS":[{"k":"play","n":3},{"k":"appel","n":4},{"k":"draw","n":3},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"DIMAVERSE":[{"k":"play","n":3},{"k":"passif","n":3,"t":"Donne {n} copies de Tech à l’adversaire avec DIMAVERSE"},{"k":"def","n":6},{"k":"taken","n":15},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"stay","n":8,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"PIGTAIL":[{"k":"play","n":3},{"k":"baroud","n":3,"t":"Rends ton module gratuit {n} fois avec le Baroud de PIGTAIL"},{"k":"draw","n":3},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"atk","n":3,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"TRASH-BOT":[{"k":"play","n":3},{"k":"passif","n":6,"t":"Fais grandir TRASH-BOT {n} fois"},{"k":"kill","n":4},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"atkMax","n":10,"o":1,"w":1},{"k":"passif","n":4,"t":"Fais grandir TRASH-BOT {n} fois dans un même combat et gagne-le","o":1,"w":1},{"k":"win","n":2,"c":"field"}],"RYPEAL":[{"k":"play","n":3},{"k":"baroud","n":3,"t":"Reçois {n} cartes Tech grâce au Baroud de RYPEAL"},{"k":"draw","n":3},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"AKRYLIN":[{"k":"play","n":3},{"k":"passif","n":6},{"k":"draw","n":3},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"passif","n":4,"o":1,"w":1},{"k":"stay","n":6,"w":1},{"k":"win","n":2,"c":"field"}],"MUCUS":[{"k":"play","n":3},{"k":"fx","n":3,"t":"Désactive {n} cartes ennemies avec MUCUS"},{"k":"kill","n":3},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"fx","n":2,"t":"Désactive {n} cartes ennemies avec MUCUS dans un même combat et gagne-le","o":1,"w":1},{"k":"dmg","n":8,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"MELT":[{"k":"play","n":3},{"k":"dmg","n":12},{"k":"kill","n":3},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"kill","n":2,"o":1,"w":1},{"k":"appel","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"WATCHER":[{"k":"play","n":3},{"k":"fx","n":2,"t":"Devine juste {n} fois au jeu des 3 cartes de WATCHER"},{"k":"appel","n":4},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"fx","n":1,"t":"Devine juste avec WATCHER dans un combat et gagne-le","o":1,"w":1},{"k":"play","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"PITRA":[{"k":"play","n":3},{"k":"fx","n":3,"t":"Copie {n} effets avec l’Appel de PITRA"},{"k":"draw","n":3},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"fx","n":2,"t":"Copie {n} effets avec PITRA dans un même combat et gagne-le","o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"BALISE":[{"k":"play","n":2},{"k":"def","n":3},{"k":"stay","n":4},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"def","n":3,"o":1,"w":1},{"k":"stay","n":8,"w":1},{"k":"win","n":2,"c":"field"}],"FERRAILLEUR":[{"k":"play","n":2},{"k":"baroud","n":2},{"k":"atk","n":4},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"SENTINELLE-9":[{"k":"play","n":2},{"k":"passif","n":4},{"k":"kill","n":3},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"passif","n":4,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"alive"}],"VOLT":[{"k":"play","n":2},{"k":"appel","n":3},{"k":"dmg","n":12},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"lkill","n":1}],"COLIBRI":[{"k":"play","n":2},{"k":"baroud","n":2},{"k":"taken","n":12},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"RADAR":[{"k":"play","n":2},{"k":"appel","n":3},{"k":"kill","n":2},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"play"}],"MULET":[{"k":"play","n":2},{"k":"passif","n":4},{"k":"def","n":3},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"passif","n":3,"o":1,"w":1},{"k":"stay","n":6,"w":1},{"k":"win","n":2,"c":"alive"}],"ÉCLAIREUR":[{"k":"play","n":2},{"k":"kill","n":3},{"k":"atk0","n":2},{"k":"combat","n":1,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmg","n":10,"o":1,"w":1},{"k":"lkill","n":1}],"RECYCLEUR":[{"k":"play","n":2},{"k":"appel","n":3},{"k":"taken","n":10},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"DRONE-BOUCLIER":[{"k":"play","n":2},{"k":"passif","n":4},{"k":"def","n":4},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"passif","n":3,"o":1,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":2,"c":"alive"}],"EVEN":[{"k":"play","n":3},{"k":"dmg","n":15},{"k":"appel","n":4},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"dmg","n":8,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"CONQUEST":[{"k":"play","n":4},{"k":"appel","n":4},{"k":"draw","n":4},{"k":"combat","n":2,"m":"BAVURES"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"WHIPLASH":[{"k":"play","n":4},{"k":"atk0","n":6},{"k":"kill","n":5},{"k":"combat","n":2,"m":"BAVURES"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"lkill","n":1}],"BEAST":[{"k":"play","n":4},{"k":"taken","n":30},{"k":"def","n":8},{"k":"combat","n":2,"m":"AZ-5"},{"k":"own","n":2},{"k":"taken","n":15,"o":1,"w":1},{"k":"stay","n":8,"w":1},{"k":"win","n":3,"c":"alive"}],"SHADOW":[{"k":"play","n":4},{"k":"appel","n":6},{"k":"kill","n":4},{"k":"combat","n":2,"m":"SAPHYR"},{"k":"own","n":2},{"k":"play","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmgL","n":6,"o":1,"w":1}],"CHEIF 117":[{"k":"play","n":4},{"k":"appel","n":6,"t":"Pioche {n} cartes grâce à l’Appel de CHEIF 117"},{"k":"dmg","n":25},{"k":"combat","n":2,"m":"SAPHYR"},{"k":"own","n":2},{"k":"appel","n":2,"t":"Pioche {n} cartes grâce à CHEIF 117 dans un même combat et gagne-le","o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"lkill","n":1}],"NEUTRON":[{"k":"play","n":4},{"k":"taken","n":30},{"k":"kill","n":4},{"k":"combat","n":2,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"taken","n":15,"o":1,"w":1},{"k":"def","n":4,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"MED-POD":[{"k":"play","n":4},{"k":"baroud","n":4},{"k":"atk","n":8},{"k":"combat","n":2,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"RHINO":[{"k":"play","n":4},{"k":"dmgL","n":20},{"k":"draw","n":4},{"k":"ult","n":2},{"k":"combat","n":2,"m":"T-ARMS 09"},{"k":"lkill","n":1},{"k":"appel","n":2,"o":1,"w":1},{"k":"dmgL","n":10,"o":1,"w":1}],"EXO-MKVII":[{"k":"play","n":4},{"k":"dmg","n":30},{"k":"kill","n":6},{"k":"combat","n":2,"m":"BAVURES"},{"k":"own","n":2},{"k":"kill","n":3,"o":1,"w":1},{"k":"appel","n":2,"o":1,"w":1},{"k":"dmg","n":12,"o":1,"w":1}],"HAKILX":[{"k":"play","n":4},{"k":"taken","n":30},{"k":"stay","n":8},{"k":"combat","n":2,"m":"AZ-5"},{"k":"own","n":2},{"k":"stay","n":10,"w":1},{"k":"taken","n":15,"o":1,"w":1},{"k":"win","n":3,"c":"alive"}],"SEEKER":[{"k":"play","n":4},{"k":"fx","n":4,"t":"Désactive {n} cartes ennemies avec SEEKER"},{"k":"kill","n":5},{"k":"combat","n":2,"m":"BAVURES"},{"k":"own","n":2},{"k":"fx","n":2,"t":"Désactive {n} cartes ennemies avec SEEKER dans un même combat et gagne-le","o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"LARVOTRON":[{"k":"play","n":4},{"k":"passif","n":6,"t":"LARVOTRON change de camp {n} fois"},{"k":"baroud","n":2},{"k":"atk","n":8},{"k":"combat","n":2,"a":"MATRIARCHE"},{"k":"passif","n":3,"t":"LARVOTRON change de camp {n} fois dans un même combat et tu gagnes","o":1,"w":1},{"k":"atk","n":3,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"GOLDY":[{"k":"play","n":4},{"k":"atk","n":10},{"k":"def","n":6},{"k":"combat","n":2,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"atk","n":4,"o":1,"w":1},{"k":"stay","n":8,"w":1},{"k":"win","n":3,"c":"field"}],"LOUZY":[{"k":"play","n":4},{"k":"appel","n":4,"t":"Bloque {n} fois 2 mana adverses avec l’Appel de LOUZY"},{"k":"stay","n":6},{"k":"combat","n":2,"m":"SAPHYR"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"RODEUR":[{"k":"play","n":4},{"k":"dmg","n":30},{"k":"kill","n":6},{"k":"combat","n":2,"m":"BAVURES"},{"k":"own","n":2},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmg","n":12,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"CHAOS":[{"k":"play","n":4},{"k":"baroud","n":4,"t":"Échange les pioches {n} fois avec le Baroud de CHAOS"},{"k":"draw","n":4},{"k":"combat","n":2,"m":"SAPHYR"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"DAMNATION":[{"k":"play","n":4},{"k":"baroud","n":4,"t":"Mets le feu {n} fois avec le Baroud de DAMNATION"},{"k":"kill","n":6,"t":"Détruis {n} cartes ennemies avec DAMNATION et son feu"},{"k":"dmg","n":30,"t":"Inflige {n} dégâts aux cartes ennemies avec DAMNATION et son feu"},{"k":"combat","n":2,"m":"PROK-IEM"},{"k":"kill","n":3,"t":"Détruis {n} cartes ennemies avec DAMNATION et son feu dans un même combat et gagne-le","o":1,"w":1},{"k":"baroud","n":2,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"DELOK":[{"k":"play","n":5},{"k":"atk0","n":8},{"k":"kill","n":8},{"k":"dmgL","n":15},{"k":"combat","n":2,"m":"BAVURES"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmgL","n":8,"o":1,"w":1},{"k":"lkill","n":1}],"MED-07":[{"k":"play","n":5},{"k":"taken","n":40},{"k":"def","n":10},{"k":"kill","n":5},{"k":"combat","n":2,"m":"AZ-5"},{"k":"taken","n":20,"o":1,"w":1},{"k":"stay","n":10,"w":1},{"k":"win","n":3,"c":"alive"}],"MORPHE":[{"k":"play","n":5},{"k":"atk0","n":8},{"k":"dmg","n":40},{"k":"kill","n":8},{"k":"combat","n":2,"m":"ROCKET"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmg","n":15,"o":1,"w":1},{"k":"lkill","n":1}],"GAPIX":[{"k":"play","n":5},{"k":"dmg","n":40},{"k":"appel","n":8},{"k":"kill","n":8},{"k":"combat","n":2,"m":"BAVURES"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmg","n":15,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"GAZELLE":[{"k":"play","n":5},{"k":"dmg","n":40},{"k":"kill","n":8},{"k":"ult","n":3},{"k":"combat","n":2,"m":"ROCKET"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmg","n":15,"o":1,"w":1},{"k":"win","n":3,"c":"alive"}],"STAR-HUNTER":[{"k":"play","n":5},{"k":"kill","n":10},{"k":"atk","n":12},{"k":"ult","n":3},{"k":"combat","n":2,"m":"BAVURES"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmgL","n":8,"o":1,"w":1},{"k":"lkill","n":1}],"TUNNELIER":[{"k":"play","n":5},{"k":"taken","n":40},{"k":"dmg","n":25},{"k":"def","n":10},{"k":"combat","n":2,"m":"AZ-5"},{"k":"taken","n":20,"o":1,"w":1},{"k":"stay","n":10,"w":1},{"k":"win","n":3,"c":"field"}],"GRIEVER":[{"k":"play","n":5},{"k":"appel","n":8,"t":"Déclenche {n} Barouds d’honneur avec l’Appel de GRIEVER"},{"k":"kill","n":8},{"k":"draw","n":5},{"k":"combat","n":2,"m":"PROK-IEM"},{"k":"kill","n":3,"o":1,"w":1},{"k":"atk","n":4,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"AMALGAME":[{"k":"play","n":5},{"k":"baroud","n":5},{"k":"play","n":3,"of":["MALGAME"],"t":"Joue MALGAME {n} fois"},{"k":"kill","n":8},{"k":"combat","n":2,"m":"PROK-IEM"},{"k":"play","n":1,"of":["MALGAME"],"t":"Joue MALGAME dans un combat et gagne-le","o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"MAGNEMER":[{"k":"play","n":5},{"k":"atk0","n":8},{"k":"kill","n":8},{"k":"dmg","n":30},{"k":"combat","n":1,"a":"LE COMÈTEUR"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmgL","n":8,"o":1,"w":1},{"k":"win","n":3,"c":"alive"}],"EL-DIABLO":[{"k":"play","n":5},{"k":"passif","n":15},{"k":"kill","n":10},{"k":"taken","n":40},{"k":"combat","n":2,"a":"MATRIARCHE"},{"k":"passif","n":6,"o":1,"w":1},{"k":"kill","n":4,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"MATRIARCHE":[{"k":"play","n":5},{"k":"fx","n":3,"t":"Pioche {n} EL-DIABLO grâce à l’Appel de MATRIARCHE"},{"k":"baroud","n":5},{"k":"kill","n":8},{"k":"combat","n":2,"a":"EL-DIABLO"},{"k":"fx","n":1,"t":"Pioche EL-DIABLO grâce à MATRIARCHE dans un combat et gagne-le","o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"MOTOKO":[{"k":"play","n":6},{"k":"atk0","n":9},{"k":"taken","n":45},{"k":"kill","n":12},{"k":"combat","n":3,"m":"AZ-5"},{"k":"kill","n":3,"o":1,"w":1},{"k":"stay","n":10,"w":1},{"k":"win","n":4,"c":"alive"}],"ZAPPAN":[{"k":"play","n":6},{"k":"baroud","n":6},{"k":"kill","n":12},{"k":"dmgL","n":20},{"k":"combat","n":3,"m":"PROK-IEM"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmgL","n":10,"o":1,"w":1},{"k":"win","n":5,"c":"play"}],"TOA2":[{"k":"play","n":6},{"k":"taken","n":50},{"k":"baroud","n":6},{"k":"kill","n":12},{"k":"combat","n":3,"m":"PROTO-SHIELD"},{"k":"taken","n":25,"o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"win","n":4,"c":"field"}],"MOG-AI":[{"k":"play","n":6},{"k":"dmg","n":50},{"k":"dmgL","n":20},{"k":"kill","n":12},{"k":"combat","n":3,"m":"BAVURES"},{"k":"kill","n":3,"o":1,"w":1},{"k":"lkill","n":1},{"k":"dmgL","n":10,"o":1,"w":1}],"LE COMÈTEUR":[{"k":"play","n":6},{"k":"passif","n":12,"t":"Rejoue {n} Appels grâce au Passif du COMÈTEUR"},{"k":"atk0","n":9},{"k":"kill","n":12},{"k":"combat","n":3,"a":"MAGNEMER"},{"k":"passif","n":4,"t":"Rejoue {n} Appels grâce au COMÈTEUR dans un même combat et gagne-le","o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"win","n":4,"c":"alive"}]};
+var DEFI_CH={"ARKHAUL":[{"k":"play","n":2},{"k":"heal","n":15},{"k":"draw","n":2},{"k":"combat","n":1,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"heal","n":8,"o":1,"w":1},{"k":"appel","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"JIPASIS":[{"k":"play","n":2},{"k":"heal","n":15},{"k":"appel","n":3},{"k":"combat","n":1,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"heal","n":8,"o":1,"w":1},{"k":"play","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"alive"}],"HARKO":[{"k":"play","n":2},{"k":"baroud","n":2},{"k":"atk","n":4},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"BRI-KB-ROCK":[{"k":"play","n":2},{"k":"heal","n":9,"t":"Soigne {n} PV à ton chef avec le Baroud de BRI-KB-ROCK"},{"k":"def","n":3},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":3,"c":"deck"}],"BUZZY":[{"k":"play","n":2},{"k":"heal","n":6},{"k":"stay","n":4},{"k":"combat","n":1,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"heal","n":5,"o":1,"w":1},{"k":"stay","n":8,"w":1},{"k":"win","n":2,"c":"field"}],"TECHNOSORUS":[{"k":"play","n":2},{"k":"atk0","n":3},{"k":"kill","n":3},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"lkill","n":1}],"HYPPER":[{"k":"play","n":2},{"k":"taken","n":12},{"k":"def","n":4},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"taken","n":8,"o":1,"w":1},{"k":"stay","n":6,"w":1},{"k":"win","n":2,"c":"alive"}],"DILUS":[{"k":"play","n":2},{"k":"appel","n":3,"t":"Pioche {n} cartes grâce à l’Appel de DILUS"},{"k":"draw","n":2},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"appel","n":2,"t":"Pioche {n} cartes grâce à DILUS dans un même combat et gagne-le","o":1,"w":1},{"k":"play","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"KRIGER":[{"k":"play","n":2},{"k":"dmgL","n":6},{"k":"atk","n":4},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"dmgL","n":6,"o":1,"w":1},{"k":"lkill","n":1},{"k":"win","n":3,"c":"play"}],"SCOPT":[{"k":"play","n":2},{"k":"atk0","n":3},{"k":"dmg","n":12},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmgL","n":4,"o":1,"w":1}],"DUMADED":[{"k":"play","n":2},{"k":"passif","n":6},{"k":"dmg","n":6},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"passif","n":5,"o":1,"w":1},{"k":"kill","n":1,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"LACRIUM":[{"k":"play","n":2},{"k":"atk0","n":3},{"k":"kill","n":3},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"dmg","n":8,"o":1,"w":1},{"k":"lkill","n":1}],"RAZOPS":[{"k":"play","n":2},{"k":"shield","n":12},{"k":"def","n":3},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"shield","n":6,"o":1,"w":1},{"k":"appel","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"alive"}],"FENCY":[{"k":"play","n":2},{"k":"taken","n":12},{"k":"stay","n":5},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"taken","n":10,"o":1,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"EXO-MKI":[{"k":"play","n":2},{"k":"baroud","n":2},{"k":"draw","n":2},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"atk","n":3,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"GOTHIKA":[{"k":"play","n":2},{"k":"dmg","n":15},{"k":"kill","n":3},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmg","n":8,"o":1,"w":1},{"k":"appel","n":2,"o":1,"w":1}],"TORTUGA":[{"k":"play","n":2},{"k":"shield","n":5,"t":"TORTUGA gagne {n} DEF grâce à son Passif"},{"k":"taken","n":12},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"dfMax","n":6,"o":1,"w":1},{"k":"stay","n":6,"w":1},{"k":"win","n":2,"c":"field"}],"ELYSIUM":[{"k":"play","n":2},{"k":"baroud","n":2},{"k":"dmg","n":10},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"SCOOT":[{"k":"play","n":2},{"k":"atk","n":5},{"k":"kill","n":3},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmgL","n":3,"o":1,"w":1},{"k":"win","n":2,"c":"alive"}],"POUNDER":[{"k":"play","n":2},{"k":"dmg","n":15},{"k":"taken","n":10},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"dmg","n":8,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"PITTY BELL":[{"k":"play","n":2},{"k":"atk","n":5},{"k":"draw","n":2},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"atk","n":3,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmgL","n":3,"o":1,"w":1}],"SOSFOR":[{"k":"play","n":2},{"k":"def","n":4},{"k":"kill","n":3},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"stay","n":6,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"alive"}],"GAST":[{"k":"play","n":2},{"k":"dmg","n":12},{"k":"die","n":2},{"k":"combat","n":1,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"atk","n":3,"o":1,"w":1},{"k":"kill","n":1,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"TANDEEM":[{"k":"play","n":2},{"k":"shield","n":8,"t":"TANDEEM gagne {n} DEF grâce aux cartes Tech jouées"},{"k":"def","n":4},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"shield","n":6,"t":"TANDEEM gagne {n} DEF grâce aux Tech dans un même combat et tu gagnes","o":1,"w":1},{"k":"dfMax","n":8,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"MARCH":[{"k":"play","n":2},{"k":"appel","n":3,"t":"Change de module {n} fois avec l’Appel de MARCH"},{"k":"draw","n":2},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"play","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"GATEKEEPER":[{"k":"play","n":2},{"k":"taken","n":15},{"k":"def","n":4},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"taken","n":10,"o":1,"w":1},{"k":"stay","n":6,"w":1},{"k":"win","n":2,"c":"alive"}],"KEEPER":[{"k":"play","n":2},{"k":"taken","n":12},{"k":"kill","n":2},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"taken","n":8,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"FL-1":[{"k":"play","n":2},{"k":"atk0","n":3},{"k":"dmgL","n":4},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"dmgL","n":4,"o":1,"w":1},{"k":"lkill","n":1}],"PRAWN":[{"k":"play","n":3},{"k":"baroud","n":3,"t":"Pioche {n} cartes grâce au Baroud de PRAWN"},{"k":"draw","n":3},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"EXO-MKV":[{"k":"play","n":3},{"k":"atk0","n":4},{"k":"kill","n":4},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"lkill","n":1}],"DOZEUR":[{"k":"play","n":3},{"k":"appel","n":4,"t":"Renvoie {n} cartes de la main adverse dans son deck avec DOZEUR"},{"k":"draw","n":3},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"EXO-MKIV":[{"k":"play","n":3},{"k":"atk0","n":4},{"k":"dmg","n":20},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"dmg","n":10,"o":1,"w":1},{"k":"dmgL","n":6,"o":1,"w":1}],"CATER-PILLARD":[{"k":"play","n":3},{"k":"taken","n":20},{"k":"def","n":6},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"taken","n":12,"o":1,"w":1},{"k":"stay","n":7,"w":1},{"k":"win","n":3,"c":"alive"}],"EXO-MKX":[{"k":"play","n":3},{"k":"taken","n":20},{"k":"kill","n":3},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"taken","n":12,"o":1,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"SYLVERLAKE":[{"k":"play","n":3},{"k":"appel","n":3},{"k":"kill","n":3,"of":["ANAKA","KOTAMA"],"t":"Détruis {n} cartes ennemies avec les jetons ANAKA et KOTAMA"},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"kill","n":2,"of":["ANAKA","KOTAMA"],"t":"Détruis {n} cartes ennemies avec ANAKA et KOTAMA dans un même combat et gagne-le","o":1,"w":1},{"k":"appel","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"CASSIS":[{"k":"play","n":3},{"k":"appel","n":4},{"k":"draw","n":3},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"DIMAVERSE":[{"k":"play","n":3},{"k":"passif","n":3,"t":"Donne {n} copies de Tech à l’adversaire avec DIMAVERSE"},{"k":"def","n":6},{"k":"taken","n":15},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"stay","n":8,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"PIGTAIL":[{"k":"play","n":3},{"k":"baroud","n":3,"t":"Rends ton module gratuit {n} fois avec le Baroud de PIGTAIL"},{"k":"draw","n":3},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"atk","n":3,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"TRASH-BOT":[{"k":"play","n":3},{"k":"passif","n":6,"t":"Fais grandir TRASH-BOT {n} fois"},{"k":"kill","n":4},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"atkMax","n":10,"o":1,"w":1},{"k":"passif","n":4,"t":"Fais grandir TRASH-BOT {n} fois dans un même combat et gagne-le","o":1,"w":1},{"k":"win","n":2,"c":"field"}],"RYPEAL":[{"k":"play","n":3},{"k":"baroud","n":3,"t":"Reçois {n} cartes Tech grâce au Baroud de RYPEAL"},{"k":"draw","n":3},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"AKRYLIN":[{"k":"play","n":3},{"k":"passif","n":6},{"k":"draw","n":3},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"passif","n":4,"o":1,"w":1},{"k":"stay","n":6,"w":1},{"k":"win","n":2,"c":"field"}],"MUCUS":[{"k":"play","n":3},{"k":"fx","n":3,"t":"Désactive {n} cartes ennemies avec MUCUS"},{"k":"kill","n":3},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"fx","n":2,"t":"Désactive {n} cartes ennemies avec MUCUS dans un même combat et gagne-le","o":1,"w":1},{"k":"dmg","n":8,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"MELT":[{"k":"play","n":3},{"k":"dmg","n":12},{"k":"kill","n":3},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"kill","n":2,"o":1,"w":1},{"k":"appel","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"WATCHER":[{"k":"play","n":3},{"k":"fx","n":2,"t":"Devine juste {n} fois au jeu des 3 cartes de WATCHER"},{"k":"appel","n":4},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"fx","n":1,"t":"Devine juste avec WATCHER dans un combat et gagne-le","o":1,"w":1},{"k":"play","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"PITRA":[{"k":"play","n":3},{"k":"fx","n":3,"t":"Copie {n} effets avec l’Appel de PITRA"},{"k":"draw","n":3},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"fx","n":2,"t":"Copie {n} effets avec PITRA dans un même combat et gagne-le","o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"BALISE":[{"k":"play","n":2},{"k":"def","n":3},{"k":"stay","n":4},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"def","n":3,"o":1,"w":1},{"k":"stay","n":8,"w":1},{"k":"win","n":2,"c":"field"}],"FERRAILLEUR":[{"k":"play","n":2},{"k":"baroud","n":2},{"k":"atk","n":4},{"k":"combat","n":1,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"SENTINELLE-9":[{"k":"play","n":2},{"k":"passif","n":4},{"k":"kill","n":3},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"passif","n":4,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"alive"}],"VOLT":[{"k":"play","n":2},{"k":"appel","n":3},{"k":"dmg","n":12},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"lkill","n":1}],"COLIBRI":[{"k":"play","n":2},{"k":"baroud","n":2},{"k":"taken","n":12},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"CAMÉLÉON":[{"k":"play","n":2},{"k":"appel","n":3},{"k":"kill","n":2},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"atkMax","n":5,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"RICOCHET":[{"k":"play","n":2},{"k":"appel","n":3},{"k":"kill","n":3},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmg","n":8,"o":1,"w":1},{"k":"win","n":2,"c":"play"}],"COURT-JUS":[{"k":"play","n":2},{"k":"appel","n":3},{"k":"taken","n":10},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"BRANCARDIER":[{"k":"play","n":2},{"k":"passif","n":4},{"k":"heal","n":8},{"k":"combat","n":1,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"heal","n":6,"o":1,"w":1},{"k":"stay","n":6,"w":1},{"k":"win","n":2,"c":"alive"}],"MORTIER":[{"k":"play","n":2},{"k":"passif","n":5},{"k":"dmg","n":8},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"passif","n":4,"o":1,"w":1},{"k":"dmgL","n":3,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"CONDENSATEUR":[{"k":"play","n":2},{"k":"passif","n":4},{"k":"dmg","n":10},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"atkMax","n":7,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"lkill","n":1}],"PASSE-MURAILLE":[{"k":"play","n":2},{"k":"kill","n":3},{"k":"dmg","n":10},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmg","n":8,"o":1,"w":1},{"k":"win","n":2,"c":"play"}],"BÉLIER":[{"k":"play","n":2},{"k":"atk0","n":3},{"k":"dmgL","n":4},{"k":"combat","n":1,"m":"BAVURES"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"dmgL","n":4,"o":1,"w":1},{"k":"lkill","n":1}],"HÉRISSON":[{"k":"play","n":2},{"k":"passif","n":4},{"k":"taken","n":12},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"passif","n":3,"o":1,"w":1},{"k":"stay","n":6,"w":1},{"k":"win","n":2,"c":"alive"}],"COFFRE-FORT":[{"k":"play","n":2},{"k":"baroud","n":2},{"k":"taken","n":12},{"k":"combat","n":1,"m":"AZ-5"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"taken","n":8,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"RADAR":[{"k":"play","n":2},{"k":"appel","n":3},{"k":"kill","n":2},{"k":"combat","n":1,"m":"ROCKET"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"play"}],"MULET":[{"k":"play","n":2},{"k":"passif","n":4},{"k":"def","n":3},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"passif","n":3,"o":1,"w":1},{"k":"stay","n":6,"w":1},{"k":"win","n":2,"c":"alive"}],"ÉCLAIREUR":[{"k":"play","n":2},{"k":"kill","n":3},{"k":"atk0","n":2},{"k":"combat","n":1,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmg","n":10,"o":1,"w":1},{"k":"lkill","n":1}],"RECYCLEUR":[{"k":"play","n":2},{"k":"appel","n":3},{"k":"taken","n":10},{"k":"combat","n":1,"m":"SAPHYR"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":2,"c":"field"}],"DRONE-BOUCLIER":[{"k":"play","n":2},{"k":"passif","n":4},{"k":"def","n":4},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"passif","n":3,"o":1,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":2,"c":"alive"}],"EVEN":[{"k":"play","n":3},{"k":"dmg","n":15},{"k":"appel","n":4},{"k":"combat","n":1,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"dmg","n":8,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"play"}],"CONQUEST":[{"k":"play","n":4},{"k":"appel","n":4},{"k":"draw","n":4},{"k":"combat","n":2,"m":"BAVURES"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"WHIPLASH":[{"k":"play","n":4},{"k":"atk0","n":6},{"k":"kill","n":5},{"k":"combat","n":2,"m":"BAVURES"},{"k":"own","n":2},{"k":"atk0","n":2,"o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"lkill","n":1}],"BEAST":[{"k":"play","n":4},{"k":"taken","n":30},{"k":"def","n":8},{"k":"combat","n":2,"m":"AZ-5"},{"k":"own","n":2},{"k":"taken","n":15,"o":1,"w":1},{"k":"stay","n":8,"w":1},{"k":"win","n":3,"c":"alive"}],"SHADOW":[{"k":"play","n":4},{"k":"appel","n":6},{"k":"kill","n":4},{"k":"combat","n":2,"m":"SAPHYR"},{"k":"own","n":2},{"k":"play","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmgL","n":6,"o":1,"w":1}],"CHEIF 117":[{"k":"play","n":4},{"k":"appel","n":6,"t":"Pioche {n} cartes grâce à l’Appel de CHEIF 117"},{"k":"dmg","n":25},{"k":"combat","n":2,"m":"SAPHYR"},{"k":"own","n":2},{"k":"appel","n":2,"t":"Pioche {n} cartes grâce à CHEIF 117 dans un même combat et gagne-le","o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"lkill","n":1}],"NEUTRON":[{"k":"play","n":4},{"k":"taken","n":30},{"k":"kill","n":4},{"k":"combat","n":2,"m":"PROTO-SHIELD"},{"k":"own","n":2},{"k":"taken","n":15,"o":1,"w":1},{"k":"def","n":4,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"MED-POD":[{"k":"play","n":4},{"k":"baroud","n":4},{"k":"atk","n":8},{"k":"combat","n":2,"m":"PROK-IEM"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"RHINO":[{"k":"play","n":4},{"k":"dmgL","n":20},{"k":"draw","n":4},{"k":"ult","n":2},{"k":"combat","n":2,"m":"T-ARMS 09"},{"k":"lkill","n":1},{"k":"appel","n":2,"o":1,"w":1},{"k":"dmgL","n":10,"o":1,"w":1}],"EXO-MKVII":[{"k":"play","n":4},{"k":"dmg","n":30},{"k":"kill","n":6},{"k":"combat","n":2,"m":"BAVURES"},{"k":"own","n":2},{"k":"kill","n":3,"o":1,"w":1},{"k":"appel","n":2,"o":1,"w":1},{"k":"dmg","n":12,"o":1,"w":1}],"HAKILX":[{"k":"play","n":4},{"k":"taken","n":30},{"k":"stay","n":8},{"k":"combat","n":2,"m":"AZ-5"},{"k":"own","n":2},{"k":"stay","n":10,"w":1},{"k":"taken","n":15,"o":1,"w":1},{"k":"win","n":3,"c":"alive"}],"SEEKER":[{"k":"play","n":4},{"k":"fx","n":4,"t":"Désactive {n} cartes ennemies avec SEEKER"},{"k":"kill","n":5},{"k":"combat","n":2,"m":"BAVURES"},{"k":"own","n":2},{"k":"fx","n":2,"t":"Désactive {n} cartes ennemies avec SEEKER dans un même combat et gagne-le","o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"LARVOTRON":[{"k":"play","n":4},{"k":"passif","n":6,"t":"LARVOTRON change de camp {n} fois"},{"k":"baroud","n":2},{"k":"atk","n":8},{"k":"combat","n":2,"a":"MATRIARCHE"},{"k":"passif","n":3,"t":"LARVOTRON change de camp {n} fois dans un même combat et tu gagnes","o":1,"w":1},{"k":"atk","n":3,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"GOLDY":[{"k":"play","n":4},{"k":"atk","n":10},{"k":"def","n":6},{"k":"combat","n":2,"m":"T-ARMS 09"},{"k":"own","n":2},{"k":"atk","n":4,"o":1,"w":1},{"k":"stay","n":8,"w":1},{"k":"win","n":3,"c":"field"}],"LOUZY":[{"k":"play","n":4},{"k":"appel","n":4,"t":"Bloque {n} fois 2 mana adverses avec l’Appel de LOUZY"},{"k":"stay","n":6},{"k":"combat","n":2,"m":"SAPHYR"},{"k":"own","n":2},{"k":"appel","n":2,"o":1,"w":1},{"k":"def","n":3,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"RODEUR":[{"k":"play","n":4},{"k":"dmg","n":30},{"k":"kill","n":6},{"k":"combat","n":2,"m":"BAVURES"},{"k":"own","n":2},{"k":"kill","n":2,"o":1,"w":1},{"k":"dmg","n":12,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"CHAOS":[{"k":"play","n":4},{"k":"baroud","n":4,"t":"Échange les pioches {n} fois avec le Baroud de CHAOS"},{"k":"draw","n":4},{"k":"combat","n":2,"m":"SAPHYR"},{"k":"own","n":2},{"k":"baroud","n":2,"o":1,"w":1},{"k":"kill","n":2,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"DAMNATION":[{"k":"play","n":4},{"k":"baroud","n":4,"t":"Mets le feu {n} fois avec le Baroud de DAMNATION"},{"k":"kill","n":6,"t":"Détruis {n} cartes ennemies avec DAMNATION et son feu"},{"k":"dmg","n":30,"t":"Inflige {n} dégâts aux cartes ennemies avec DAMNATION et son feu"},{"k":"combat","n":2,"m":"PROK-IEM"},{"k":"kill","n":3,"t":"Détruis {n} cartes ennemies avec DAMNATION et son feu dans un même combat et gagne-le","o":1,"w":1},{"k":"baroud","n":2,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"DELOK":[{"k":"play","n":5},{"k":"atk0","n":8},{"k":"kill","n":8},{"k":"dmgL","n":15},{"k":"combat","n":2,"m":"BAVURES"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmgL","n":8,"o":1,"w":1},{"k":"lkill","n":1}],"MED-07":[{"k":"play","n":5},{"k":"taken","n":40},{"k":"def","n":10},{"k":"kill","n":5},{"k":"combat","n":2,"m":"AZ-5"},{"k":"taken","n":20,"o":1,"w":1},{"k":"stay","n":10,"w":1},{"k":"win","n":3,"c":"alive"}],"MORPHE":[{"k":"play","n":5},{"k":"atk0","n":8},{"k":"dmg","n":40},{"k":"kill","n":8},{"k":"combat","n":2,"m":"ROCKET"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmg","n":15,"o":1,"w":1},{"k":"lkill","n":1}],"GAPIX":[{"k":"play","n":5},{"k":"dmg","n":40},{"k":"appel","n":8},{"k":"kill","n":8},{"k":"combat","n":2,"m":"BAVURES"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmg","n":15,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"GAZELLE":[{"k":"play","n":5},{"k":"dmg","n":40},{"k":"kill","n":8},{"k":"ult","n":3},{"k":"combat","n":2,"m":"ROCKET"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmg","n":15,"o":1,"w":1},{"k":"win","n":3,"c":"alive"}],"STAR-HUNTER":[{"k":"play","n":5},{"k":"kill","n":10},{"k":"atk","n":12},{"k":"ult","n":3},{"k":"combat","n":2,"m":"BAVURES"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmgL","n":8,"o":1,"w":1},{"k":"lkill","n":1}],"TUNNELIER":[{"k":"play","n":5},{"k":"taken","n":40},{"k":"dmg","n":25},{"k":"def","n":10},{"k":"combat","n":2,"m":"AZ-5"},{"k":"taken","n":20,"o":1,"w":1},{"k":"stay","n":10,"w":1},{"k":"win","n":3,"c":"field"}],"GRIEVER":[{"k":"play","n":5},{"k":"appel","n":8,"t":"Déclenche {n} Barouds d’honneur avec l’Appel de GRIEVER"},{"k":"kill","n":8},{"k":"draw","n":5},{"k":"combat","n":2,"m":"PROK-IEM"},{"k":"kill","n":3,"o":1,"w":1},{"k":"atk","n":4,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"AMALGAME":[{"k":"play","n":5},{"k":"baroud","n":5},{"k":"play","n":3,"of":["MALGAME"],"t":"Joue MALGAME {n} fois"},{"k":"kill","n":8},{"k":"combat","n":2,"m":"PROK-IEM"},{"k":"play","n":1,"of":["MALGAME"],"t":"Joue MALGAME dans un combat et gagne-le","o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"MAGNEMER":[{"k":"play","n":5},{"k":"atk0","n":8},{"k":"kill","n":8},{"k":"dmg","n":30},{"k":"combat","n":1,"a":"LE COMÈTEUR"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmgL","n":8,"o":1,"w":1},{"k":"win","n":3,"c":"alive"}],"EL-DIABLO":[{"k":"play","n":5},{"k":"passif","n":15},{"k":"kill","n":10},{"k":"taken","n":40},{"k":"combat","n":2,"a":"MATRIARCHE"},{"k":"passif","n":6,"o":1,"w":1},{"k":"kill","n":4,"o":1,"w":1},{"k":"win","n":3,"c":"field"}],"MATRIARCHE":[{"k":"play","n":5},{"k":"fx","n":3,"t":"Pioche {n} EL-DIABLO grâce à l’Appel de MATRIARCHE"},{"k":"baroud","n":5},{"k":"kill","n":8},{"k":"combat","n":2,"a":"EL-DIABLO"},{"k":"fx","n":1,"t":"Pioche EL-DIABLO grâce à MATRIARCHE dans un combat et gagne-le","o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"win","n":4,"c":"play"}],"MOTOKO":[{"k":"play","n":6},{"k":"atk0","n":9},{"k":"taken","n":45},{"k":"kill","n":12},{"k":"combat","n":3,"m":"AZ-5"},{"k":"kill","n":3,"o":1,"w":1},{"k":"stay","n":10,"w":1},{"k":"win","n":4,"c":"alive"}],"ZAPPAN":[{"k":"play","n":6},{"k":"baroud","n":6},{"k":"kill","n":12},{"k":"dmgL","n":20},{"k":"combat","n":3,"m":"PROK-IEM"},{"k":"kill","n":3,"o":1,"w":1},{"k":"dmgL","n":10,"o":1,"w":1},{"k":"win","n":5,"c":"play"}],"TOA2":[{"k":"play","n":6},{"k":"taken","n":50},{"k":"baroud","n":6},{"k":"kill","n":12},{"k":"combat","n":3,"m":"PROTO-SHIELD"},{"k":"taken","n":25,"o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"win","n":4,"c":"field"}],"MOG-AI":[{"k":"play","n":6},{"k":"dmg","n":50},{"k":"dmgL","n":20},{"k":"kill","n":12},{"k":"combat","n":3,"m":"BAVURES"},{"k":"kill","n":3,"o":1,"w":1},{"k":"lkill","n":1},{"k":"dmgL","n":10,"o":1,"w":1}],"LE COMÈTEUR":[{"k":"play","n":6},{"k":"passif","n":12,"t":"Rejoue {n} Appels grâce au Passif du COMÈTEUR"},{"k":"atk0","n":9},{"k":"kill","n":12},{"k":"combat","n":3,"a":"MAGNEMER"},{"k":"passif","n":4,"t":"Rejoue {n} Appels grâce au COMÈTEUR dans un même combat et gagne-le","o":1,"w":1},{"k":"kill","n":3,"o":1,"w":1},{"k":"win","n":4,"c":"alive"}]};
 function defiChText(x,ch){
 const n=ch.n,pl=(s,p)=>n>1?p:s;
 const de=/^LE /.test(x)?'du '+x.slice(3):(/^[AEIOUÉÈ]/.test(x)?'d’'+x:'de '+x);
