@@ -1887,8 +1887,12 @@ return;
 }
 checkChangelogOnLogin();
 }
-var BUILD_VERSION='V0.06.53';
+var BUILD_VERSION='V0.06.54';
 var CHANGELOG=[
+{v:'V0.06.54',items:[
+'BATAILLE (PvP) : une victoire rapporte maintenant 80 or et 40 XP, puis 80 or et 40 XP de plus à chaque victoire d’affilée (160, 240, 320 puis 400 or et 200 XP à la série pleine).',
+'ENTRAÎNEMENT IA : une victoire rapporte 25 or et 15 XP, toujours jusqu’à 10 victoires par jour. Le PvP rapporte désormais plus que l’Entraînement.',
+]},
 {v:'V0.06.53',items:[
 'Batterie : au repos (6 s sans toucher l’écran), les reflets des cases du menu, les cartes en relief, la carte en grand et les flammes des révélations (boosters, Draft à l’aveugle) s’arrêtent comme le reste des animations ; tout repart au moindre toucher, là où ça s’était arrêté.',
 'Combat quitté pendant une animation de carte (ex. LARVOTRON) : l’animation s’arrête proprement, sans erreur en arrière-plan.',
@@ -15499,7 +15503,7 @@ setInterval(()=>{specTileRender();const v=document.getElementById('specOpView');
 specTileRender();
 var PVP_DIRTY=false;
 var batSelected=null,batMode='ai';
-const BAT_STREAK_MAX=5,BAT_WIN_GOLD=25,BAT_WIN_XP=15;
+const BAT_STREAK_MAX=5,BAT_WIN_GOLD=80,BAT_WIN_XP=40;
 var batStreakShown={ai:-1,pvp:-1};
 function batRenderStreak(){
 const pv=batMode==='pvp',mk=pv?'pvp':'ai';
