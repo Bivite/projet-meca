@@ -1,122 +1,122 @@
 [
 {
 "p": "cards/archiviste-art-ext.webp",
-"sha": "8ab236ad5b9291ac8488e144e44321a386f2e42653a6915ffe842eb7d380895a",
-"n": 142000,
+"sha": "e930c2548b8e5b9acc936392367ed9693382519dc1553a9a98779b336d813fb5",
+"n": 136232,
 "ct": "image/webp"
 },
 {
 "p": "cards/archiviste-art.webp",
-"sha": "14564c59f7cb1ec6fe9ea4531a669c74954465a302b879e1aad96ba054990e30",
-"n": 142000,
+"sha": "e930c2548b8e5b9acc936392367ed9693382519dc1553a9a98779b336d813fb5",
+"n": 136232,
 "ct": "image/webp"
 },
 {
 "p": "cards/brouilleur-art-ext.webp",
-"sha": "44578a00cd9dae138d5410b86b62fc2ea918b6904646027b037dbaf188036a77",
-"n": 118894,
+"sha": "a310f6f1cc4024549c5e54361c541c5f24286b3067744c48554cc6bc1e864681",
+"n": 113126,
 "ct": "image/webp"
 },
 {
 "p": "cards/brouilleur-art.webp",
-"sha": "b63fbfa2ba61a1ebdc7c749bdb8930335a551ff8078abb8b92a8a1c77f291253",
-"n": 118894,
+"sha": "a310f6f1cc4024549c5e54361c541c5f24286b3067744c48554cc6bc1e864681",
+"n": 113126,
 "ct": "image/webp"
 },
 {
 "p": "cards/double-face-art-ext.webp",
-"sha": "ac83dd0d6bfed569cad780c3233da4c92cd2d0a632cd35754f051088fbbe6a69",
-"n": 151132,
+"sha": "7ccdbde058367d2bf845199e4e7104a0ddb9c0d3804f82786837accec9a244cd",
+"n": 145364,
 "ct": "image/webp"
 },
 {
 "p": "cards/double-face-art.webp",
-"sha": "3989f1ef7025af83032f9e59150bbff6f62a2a55d1c076ecc3e1f58c665f437e",
-"n": 151132,
+"sha": "7ccdbde058367d2bf845199e4e7104a0ddb9c0d3804f82786837accec9a244cd",
+"n": 145364,
 "ct": "image/webp"
 },
 {
 "p": "cards/faucheuse-art-ext.webp",
-"sha": "571fda5b0656e6f562bc5ce5c4752f4dc227aa5c1fb8003f3268acc620c2658f",
-"n": 133732,
+"sha": "43a0c2bd1a40596bcc33742e4a1a9c1836dd34f7916f2a92b167109ba6be6620",
+"n": 127964,
 "ct": "image/webp"
 },
 {
 "p": "cards/faucheuse-art.webp",
-"sha": "96783960d66151b43b3c60b5a7825470579ff2fbfde468c1c7aceaab73fb7f9a",
-"n": 133732,
+"sha": "43a0c2bd1a40596bcc33742e4a1a9c1836dd34f7916f2a92b167109ba6be6620",
+"n": 127964,
 "ct": "image/webp"
 },
 {
 "p": "cards/forge-mobile-art-ext.webp",
-"sha": "f473104f8c80715528328d369329e92fd784b98cf0077c3f2a2b9499b73fab8d",
-"n": 152772,
+"sha": "6a2f81b2cdf24f6195490a2c486565c82b7019d08617d005c33811f5ca7cdb2d",
+"n": 147004,
 "ct": "image/webp"
 },
 {
 "p": "cards/forge-mobile-art.webp",
-"sha": "c6669af9b5030584134a75012734127f40b5ab7887c9a08a93034515d6bf6177",
-"n": 152772,
+"sha": "6a2f81b2cdf24f6195490a2c486565c82b7019d08617d005c33811f5ca7cdb2d",
+"n": 147004,
 "ct": "image/webp"
 },
 {
 "p": "cards/geolier-art-ext.webp",
-"sha": "bc98a6bf3f4e5a4d35a9f6a69df73e27735093d055ac14d474092409d6d3c8db",
-"n": 143444,
+"sha": "09d5cddca6eaab4c30365f55c72c3a50e123684d36133cda00b8b0bb5dc507f9",
+"n": 137676,
 "ct": "image/webp"
 },
 {
 "p": "cards/geolier-art.webp",
-"sha": "b7bc5636be979f5123da6718e81c08df06537d4e9d57a40b6175f8e11b2700b3",
-"n": 143444,
+"sha": "09d5cddca6eaab4c30365f55c72c3a50e123684d36133cda00b8b0bb5dc507f9",
+"n": 137676,
 "ct": "image/webp"
 },
 {
 "p": "cards/kamikaze-k-art-ext.webp",
-"sha": "15be5256048e608a559c6a8e919e0a1836f7cdf1c67b32f700d9d7efaef3186b",
-"n": 142034,
+"sha": "24bf6ae13cae6383f96c78c4c91babfb8477ba3301c92f1715a41de1ffa550ae",
+"n": 136266,
 "ct": "image/webp"
 },
 {
 "p": "cards/kamikaze-k-art.webp",
-"sha": "3e67d3d35e4cd2d813c3be1639c0dff88c693a911f1fa6abe097ea709c754f4b",
-"n": 142034,
+"sha": "24bf6ae13cae6383f96c78c4c91babfb8477ba3301c92f1715a41de1ffa550ae",
+"n": 136266,
 "ct": "image/webp"
 },
 {
 "p": "cards/magneto-art-ext.webp",
-"sha": "eedb6523e457bc6e9a20ba64505212a36088299c66adc6d6acd90fcafdb72b3c",
-"n": 161334,
+"sha": "7bb3830a5fde9bc9b8a6f58f0880374a3ae793742d3cb8596a7381c0843c9727",
+"n": 155566,
 "ct": "image/webp"
 },
 {
 "p": "cards/magneto-art.webp",
-"sha": "a698fc6d0f6ca30e17bf21ad4841edb20a2a62f1467fbfb3bff92a47ed5f02d2",
-"n": 161334,
+"sha": "7bb3830a5fde9bc9b8a6f58f0880374a3ae793742d3cb8596a7381c0843c9727",
+"n": 155566,
 "ct": "image/webp"
 },
 {
 "p": "cards/parasite-art-ext.webp",
-"sha": "552f2f7bed3441276eafc886a034380c4afcded79a94c46997039021eb8bcba6",
-"n": 150086,
+"sha": "b216ed17985b046d46ac2e143d5082647d363da29e77ce74e7a6743d481b1d91",
+"n": 144318,
 "ct": "image/webp"
 },
 {
 "p": "cards/parasite-art.webp",
-"sha": "443c65678a4d874ee65ff5234efb148c94d492017e2048499ae9f2362757b85f",
-"n": 150086,
+"sha": "b216ed17985b046d46ac2e143d5082647d363da29e77ce74e7a6743d481b1d91",
+"n": 144318,
 "ct": "image/webp"
 },
 {
 "p": "cards/relais-art-ext.webp",
-"sha": "3b2ee9dc4c8e916182d5a44979fd9f6b240d1aedd13444fffa229a3a1ddafb99",
-"n": 142438,
+"sha": "f8d62c8e95820cdc581dbb0d8a74427726fcf3e53c636d1cd3cd3ede51e0298d",
+"n": 136670,
 "ct": "image/webp"
 },
 {
 "p": "cards/relais-art.webp",
-"sha": "157d9a628611bc1a373c5408d9a7fe6d1de2a7ea70111832c899a571909f0614",
-"n": 142438,
+"sha": "f8d62c8e95820cdc581dbb0d8a74427726fcf3e53c636d1cd3cd3ede51e0298d",
+"n": 136670,
 "ct": "image/webp"
 }
 ]
