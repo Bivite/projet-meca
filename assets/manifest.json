@@ -1,122 +1,62 @@
 [
 {
-"p": "cards/archiviste-art-ext.webp",
-"sha": "e930c2548b8e5b9acc936392367ed9693382519dc1553a9a98779b336d813fb5",
-"n": 136232,
-"ct": "image/webp"
+"p": "vid/magneto-0db4fe7e.mp4",
+"sha": "0db4fe7e349ee6825ff26fa567d9d6826fecbcfc4ad00e3442c9de29b580764e",
+"n": 1479971,
+"ct": "video/mp4"
 },
 {
-"p": "cards/archiviste-art.webp",
-"sha": "e930c2548b8e5b9acc936392367ed9693382519dc1553a9a98779b336d813fb5",
-"n": 136232,
-"ct": "image/webp"
+"p": "vid/faucheuse-507cbe99.mp4",
+"sha": "507cbe99e6532d4f84188b671b465a7625ca53f7211ac232bfab266a6389e164",
+"n": 1031260,
+"ct": "video/mp4"
 },
 {
-"p": "cards/brouilleur-art-ext.webp",
-"sha": "a310f6f1cc4024549c5e54361c541c5f24286b3067744c48554cc6bc1e864681",
-"n": 113126,
-"ct": "image/webp"
+"p": "vid/archiviste-19503447.mp4",
+"sha": "19503447c85cb2573e695364b777c1c7ec8ccdde960209b004ffe8c9ce34537b",
+"n": 899946,
+"ct": "video/mp4"
 },
 {
-"p": "cards/brouilleur-art.webp",
-"sha": "a310f6f1cc4024549c5e54361c541c5f24286b3067744c48554cc6bc1e864681",
-"n": 113126,
-"ct": "image/webp"
+"p": "vid/forge-mobile-7570156e.mp4",
+"sha": "7570156e2e6e7ea3e8bba3f8e8da69c0964cf77e4d8fd7327def38fbcbc0422f",
+"n": 641814,
+"ct": "video/mp4"
 },
 {
-"p": "cards/double-face-art-ext.webp",
-"sha": "7ccdbde058367d2bf845199e4e7104a0ddb9c0d3804f82786837accec9a244cd",
-"n": 145364,
-"ct": "image/webp"
+"p": "vid/geolier-a36437e4.mp4",
+"sha": "a36437e44cb15bb1cce0f2a558aee3d2a1495b8bcc00042e3c704eed96593eb0",
+"n": 1233830,
+"ct": "video/mp4"
 },
 {
-"p": "cards/double-face-art.webp",
-"sha": "7ccdbde058367d2bf845199e4e7104a0ddb9c0d3804f82786837accec9a244cd",
-"n": 145364,
-"ct": "image/webp"
+"p": "vid/parasite-af26f2dd.mp4",
+"sha": "af26f2ddc472d6394fcd9e5bdb5decf92d2209af98b5da1acdbf7cd2fcef4e54",
+"n": 1524412,
+"ct": "video/mp4"
 },
 {
-"p": "cards/faucheuse-art-ext.webp",
-"sha": "43a0c2bd1a40596bcc33742e4a1a9c1836dd34f7916f2a92b167109ba6be6620",
-"n": 127964,
-"ct": "image/webp"
+"p": "vid/double-face-0ae0bb55.mp4",
+"sha": "0ae0bb5575918f3d7cc52e3f412c2270159095e830889d21c71245be5f880d1f",
+"n": 918054,
+"ct": "video/mp4"
 },
 {
-"p": "cards/faucheuse-art.webp",
-"sha": "43a0c2bd1a40596bcc33742e4a1a9c1836dd34f7916f2a92b167109ba6be6620",
-"n": 127964,
-"ct": "image/webp"
+"p": "vid/kamikaze-k-dabb6d5e.mp4",
+"sha": "dabb6d5e6d830bfd97c41e397588b6a78f9d40de13fe2dc9f4b4fda4fa5f1c8b",
+"n": 1339389,
+"ct": "video/mp4"
 },
 {
-"p": "cards/forge-mobile-art-ext.webp",
-"sha": "6a2f81b2cdf24f6195490a2c486565c82b7019d08617d005c33811f5ca7cdb2d",
-"n": 147004,
-"ct": "image/webp"
+"p": "vid/relais-5a17fa56.mp4",
+"sha": "5a17fa560a83dbadd51cbf1aba9488c36c78e8a8735b5b6aabf0f84dce62d96f",
+"n": 677534,
+"ct": "video/mp4"
 },
 {
-"p": "cards/forge-mobile-art.webp",
-"sha": "6a2f81b2cdf24f6195490a2c486565c82b7019d08617d005c33811f5ca7cdb2d",
-"n": 147004,
-"ct": "image/webp"
-},
-{
-"p": "cards/geolier-art-ext.webp",
-"sha": "09d5cddca6eaab4c30365f55c72c3a50e123684d36133cda00b8b0bb5dc507f9",
-"n": 137676,
-"ct": "image/webp"
-},
-{
-"p": "cards/geolier-art.webp",
-"sha": "09d5cddca6eaab4c30365f55c72c3a50e123684d36133cda00b8b0bb5dc507f9",
-"n": 137676,
-"ct": "image/webp"
-},
-{
-"p": "cards/kamikaze-k-art-ext.webp",
-"sha": "24bf6ae13cae6383f96c78c4c91babfb8477ba3301c92f1715a41de1ffa550ae",
-"n": 136266,
-"ct": "image/webp"
-},
-{
-"p": "cards/kamikaze-k-art.webp",
-"sha": "24bf6ae13cae6383f96c78c4c91babfb8477ba3301c92f1715a41de1ffa550ae",
-"n": 136266,
-"ct": "image/webp"
-},
-{
-"p": "cards/magneto-art-ext.webp",
-"sha": "7bb3830a5fde9bc9b8a6f58f0880374a3ae793742d3cb8596a7381c0843c9727",
-"n": 155566,
-"ct": "image/webp"
-},
-{
-"p": "cards/magneto-art.webp",
-"sha": "7bb3830a5fde9bc9b8a6f58f0880374a3ae793742d3cb8596a7381c0843c9727",
-"n": 155566,
-"ct": "image/webp"
-},
-{
-"p": "cards/parasite-art-ext.webp",
-"sha": "b216ed17985b046d46ac2e143d5082647d363da29e77ce74e7a6743d481b1d91",
-"n": 144318,
-"ct": "image/webp"
-},
-{
-"p": "cards/parasite-art.webp",
-"sha": "b216ed17985b046d46ac2e143d5082647d363da29e77ce74e7a6743d481b1d91",
-"n": 144318,
-"ct": "image/webp"
-},
-{
-"p": "cards/relais-art-ext.webp",
-"sha": "f8d62c8e95820cdc581dbb0d8a74427726fcf3e53c636d1cd3cd3ede51e0298d",
-"n": 136670,
-"ct": "image/webp"
-},
-{
-"p": "cards/relais-art.webp",
-"sha": "f8d62c8e95820cdc581dbb0d8a74427726fcf3e53c636d1cd3cd3ede51e0298d",
-"n": 136670,
-"ct": "image/webp"
+"p": "vid/brouilleur-cd8ed74a.mp4",
+"sha": "cd8ed74ad7ba49d9069e48f8c10837d57b971efdaaf1c569b63be56a76fa703f",
+"n": 947378,
+"ct": "video/mp4"
 }
 ]
