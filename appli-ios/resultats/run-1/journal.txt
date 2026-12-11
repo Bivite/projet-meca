@@ -1,0 +1,6 @@
+1_safari_vertical : orientation 1, image 440x956
+2_safari_telephone_tourne : orientation 3, image 956x440
+3_appli_vertical : orientation 1, image 440x956, fenêtre de l'appli 440x956
+4_appli_telephone_tourne_gauche : orientation 3, image 440x956, fenêtre de l'appli 440x956
+5_appli_telephone_tourne_droite : orientation 4, image 440x956, fenêtre de l'appli 440x956
+6_appli_retour_vertical : orientation 1, image 440x956, fenêtre de l'appli 440x956
