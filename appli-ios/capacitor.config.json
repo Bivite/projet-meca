@@ -1,0 +1,14 @@
+{
+  "appId": "com.bivite.squadlock",
+  "appName": "SQUAD LOCK",
+  "webDir": "www",
+  "server": {
+    "url": "https://projet-meca.vercel.app/",
+    "errorPath": "index.html"
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0b1a2e",
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "squad-lock-appli",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Appli iPhone de SQUAD LOCK : ouvre le jeu en plein écran, toujours à la verticale",
+  "dependencies": {
+    "@capacitor/core": "9.1.1",
+    "@capacitor/ios": "9.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.1.1"
+  }
+}

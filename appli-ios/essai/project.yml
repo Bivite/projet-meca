@@ -1,0 +1,41 @@
+# Projet d'essai (XcodeGen) : un hôte vide + un test d'interface qui tourne l'iPhone simulé
+# devant Safari (le site du jeu) puis devant l'appli SQUAD LOCK, et prend des captures.
+name: Essai
+options:
+  bundleIdPrefix: com.bivite.essai
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+    DEVELOPMENT_TEAM: ""
+    GENERATE_INFOPLIST_FILE: YES
+    SWIFT_VERSION: "5.0"
+targets:
+  Hote:
+    type: application
+    platform: iOS
+    sources: [Hote]
+    settings:
+      base:
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.bivite.essai.hote
+  EssaiUI:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [EssaiUI]
+    dependencies:
+      - target: Hote
+    settings:
+      base:
+        TEST_TARGET_NAME: Hote
+        PRODUCT_BUNDLE_IDENTIFIER: com.bivite.essai.ui
+schemes:
+  EssaiUI:
+    build:
+      targets:
+        Hote: all
+        EssaiUI: [test]
+    test:
+      targets: [EssaiUI]

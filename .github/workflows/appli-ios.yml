@@ -1,0 +1,81 @@
+# Appli iPhone de SQUAD LOCK : fabrication sur un Mac de GitHub (gratuit, dépôt public) + essai de rotation dans un iPhone simulé.
+# Les captures, la vidéo et les journaux sont poussés dans appli-ios/resultats/run-N/ sur la même branche.
+name: Appli iPhone (essai)
+on:
+  push:
+    branches: [claude/project-thread-vjbiot]
+    paths: ['appli-ios/**', '.github/workflows/appli-ios.yml', '!appli-ios/resultats/**']
+permissions:
+  contents: write
+concurrency:
+  group: appli-ios
+  cancel-in-progress: true
+jobs:
+  essai:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    env:
+      OUT: ${{ github.workspace }}/appli-ios/resultats/run-${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Versions
+        run: |
+          mkdir -p "$OUT"
+          { sw_vers; xcodebuild -version; xcrun simctl list runtimes; } 2>&1 | tee "$OUT/versions.txt"
+      - name: Dépendances Capacitor
+        working-directory: appli-ios
+        run: |
+          npm ci 2>&1 | tail -5
+          npx cap sync ios 2>&1 | tee "$OUT/cap_sync.txt"
+      - name: Fabrication de l'appli (iPhone simulé)
+        working-directory: appli-ios/ios/App
+        run: |
+          set -o pipefail
+          xcodebuild -project App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/dd" \
+            CODE_SIGNING_ALLOWED=NO build > "$OUT/fabrication.txt" 2>&1 || { tail -80 "$OUT/fabrication.txt"; exit 1; }
+          tail -5 "$OUT/fabrication.txt"
+          ls "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/"
+      - name: Démarrage de l'iPhone simulé
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)['devices']
+          L=[x for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone')]
+          P=[x for x in L if 'Pro Max' in x['name']] or L
+          print(P[-1]['udid'])")
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl list devices | grep "$UDID" | tee "$OUT/iphone.txt"
+          xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b > /dev/null
+          xcrun simctl install "$UDID" "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/App.app"
+          xcrun simctl openurl "$UDID" "https://projet-meca.vercel.app/"
+          sleep 5
+      - name: Essai de rotation (Safari puis l'appli)
+        working-directory: appli-ios/essai
+        run: |
+          brew install xcodegen > /dev/null 2>&1 || true
+          xcodegen generate
+          xcrun simctl io "$UDID" recordVideo --codec=h264 --force "$RUNNER_TEMP/video.mov" > /dev/null 2>&1 &
+          REC=$!; sleep 3
+          TEST_RUNNER_SHOTS="$OUT" xcodebuild test -project Essai.xcodeproj -scheme EssaiUI -destination "id=$UDID" \
+            -derivedDataPath "$RUNNER_TEMP/dd2" -resultBundlePath "$RUNNER_TEMP/essai.xcresult" > "$OUT/essai.txt" 2>&1 || echo "ESSAI EN ÉCHEC" | tee -a "$OUT/essai.txt"
+          kill -INT $REC; sleep 4
+          tail -40 "$OUT/essai.txt"
+          ls "$OUT"
+          if ! ls "$OUT"/*.png > /dev/null 2>&1; then
+            xcrun xcresulttool export attachments --path "$RUNNER_TEMP/essai.xcresult" --output-path "$OUT" 2>&1 | tail -5 || true
+          fi
+          avconvert --source "$RUNNER_TEMP/video.mov" --preset PresetMediumQuality --output "$OUT/video.mp4" 2>&1 | tail -3 || true
+          ls -la "$OUT"
+      - name: Résultats sur la branche
+        if: always()
+        run: |
+          find "$OUT" -size +40M -delete
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f appli-ios/resultats
+          git commit -m "Essai appli iPhone : résultats du passage ${{ github.run_number }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
